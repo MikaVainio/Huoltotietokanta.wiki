@@ -15,7 +15,7 @@ Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen l
 
 Palvelin vastaa (response) pyyntöihin lähettämällä web-sivun tai tiedot asiakassovellukselle. Mikäli pyyntö on virheellinen, asiakassovellukselle lähetetään virheilmoitus (virhekoodi ja mahdollisesti sivu, jossa kerrotaan virhe käyttäjälle ymmärrettävässä muodossa.
 
-HTTP-protokollan määrittelydokumentaatio löytyy [täältä](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/ModelViewController.png)
+HTTP-protokollan määrittelydokumentaatio löytyy [täältä](https://tools.ietf.org/html/rfc2616)
 
 Node.js-pohjainen palvelin saadaan reagoimaan pyyntöön esimerkiksi seuraavan koodinkatkelman mukaisesti:
 
