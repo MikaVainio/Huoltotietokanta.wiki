@@ -6,7 +6,7 @@ Sovellusta luodaan kolmessa tasossa:
 
 ![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/ModelViewController.png)
 
-# HTTP protokolla
+# HTTP protocol
 Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle eriliaisia pyyntöjä (request), joista tärkeimmät ovat:
 * Get - sivun tai tietojen latauspyyntö asiakassovellukseen
 * Post - lomakkeen tai tietojen lähetyspyyntö palvelinsovellukselle
@@ -43,9 +43,18 @@ var jsonParser = bodyParser.json()
 // Luodaan application/x-www-form-urlencoded -parseri
 var urlencodedParser = bodyParser.urlencoded({ extended: false })
 
-// Dekoodataan /login URL-osoitteeseen tulevien POST-pyyntöjen body-osat
+// Dekoodataan URL-osoitteeseen /login  tulevien POST-pyyntöjen body-osat
 server.post('/login', urlencodedParser, function (request, response) => {
   if (!request.body) return response.sendStatus(400) //Virhe puuttuvasta body-osasta
   response.send('welcome, ' + request.body.username)
 })
 ```
+# Non blocking code
+
+# Routing
+
+# REST
+
+# Module
+
+# Partial
