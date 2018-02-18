@@ -15,7 +15,7 @@ Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan keh
 
 Sovelluksen vaatimat kirjastot (riippuvuudet) määritellään `package.json` tiedostoon. Se luodaan komentokehotteesta tai kehitysympäristön terminaali-ikkunasta komennolla `npm init` Komento kysyy käyttäjältä sovellusta koskevat perustiedot. Komennon tarkempi dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/init).
 
-Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedosto näyttää seuraavalta
+Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedosto näyttää seuraavalta:
 
 ```javascript
 {
@@ -46,7 +46,7 @@ Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedost
  
 Sovelluskehityksen aikana palvelinkoodiin tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi. Komennon dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/install).
 
-Komennon suorittaminen lisää `package.json`-tiedostoon riippuvuussuhteen ilmaisevan määrityksen
+Komennon suorittaminen lisää `package.json`-tiedostoon riippuvuussuhteen ilmaisevan määrityksen:
 ```javascript
 "devDependencies": {
     "nodemon": "^1.15.0"
