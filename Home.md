@@ -9,6 +9,39 @@ Palvelin on rakennettu seuraavien ohjelmistojen ja kirjastojen avulla:
 
 Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palvelimella suoritettavaa javascript-koodia varten. Siihen sisältyy oma pakettienhallintajärjestelmä `NPM`, jonka avulla asennetaan muut sovelluksen vaatimat kirjastot.
 ## Alkutoimet
-Ensin asennetaan [Node.js](https://nodejs.org/en/). Asennuksen jälkeen asennetaan muut tarvittavat kirjastot NPM-pakettiehallinnan avulla. Node.js lisää NPM-pakettienhallinnan tietokoneeseen.
-Sovelluksen vaatimat kirjastot (riippuvuudet) määritellään `package.json` tiedostoon. Se luodaan komennolla `npm init`
-Sovelluskehityksen aikana palvelimelle tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi.
+Ensin asennetaan Node.js kehittäjäyhteisön [lataussivulta](https://nodejs.org/en/). Asennuksen jälkeen otetaan käyttöön muut tarvittavat kirjastot NPM-pakettiehallinnan avulla. Node.js lisää NPM-pakettienhallinnan tietokoneeseen.
+
+Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan kehitysympäristössä, kuten Visual Studiossa tai Atom-editorissa. Hakemistoon luodaan sovellusta varten javascript.tiedosto, esim. `server.js`.
+
+Sovelluksen vaatimat kirjastot (riippuvuudet) määritellään `package.json` tiedostoon. Se luodaan komentokehotteesta tai kehitysympäristön terminaali-ikkunasta komennolla `npm init` Komento kysyy käyttäjältä sovellusta koskevat perustiedot. Komennon tarkempi dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/init).
+
+Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedosto näyttää seuraavalta
+
+```javascript
+{
+  "name": "huoltotietokanta",
+  "version": "1.0.0",
+  "description": "Web/REST-palvelin huoltotietojen hallintaan",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MikaVainio/Huoltotietokanta.git"
+  },
+  "keywords": [
+    "Node.js",
+    "REST"
+  ],
+  "author": "Mika Vainio",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MikaVainio/Huoltotietokanta/issues"
+  },
+  "homepage": "https://github.com/MikaVainio/Huoltotietokanta#readme"
+}
+```
+ 
+Sovelluskehityksen aikana palvelimelle tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi. Komennon dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/install).
