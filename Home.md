@@ -44,4 +44,11 @@ Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedost
 }
 ```
  
-Sovelluskehityksen aikana palvelimelle tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi. Komennon dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/install).
+Sovelluskehityksen aikana palvelinkoodiin tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi. Komennon dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/install).
+
+Komennon suorittaminen lisää `package.json`-tiedostoon riippuvuussuhteen ilmaisevan määrityksen
+```javascript
+"devDependencies": {
+    "nodemon": "^1.15.0"
+  }
+```
