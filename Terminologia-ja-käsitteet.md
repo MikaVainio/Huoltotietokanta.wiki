@@ -20,7 +20,7 @@ HTTP-protokollan määrittelydokumentaatio löytyy [täältä](https://tools.iet
 Node.js-pohjainen palvelin saadaan reagoimaan pyyntöön esimerkiksi seuraavan koodinkatkelman mukaisesti:
 
 ```javascript
-const server = http.createServer((request, response) => {
+const server = http.createServer((request, response] {
   response.statusCode = 200;
   response.setHeader('Content-Type', 'text/plain');
   response.end('Tässä pyydetyt tiedot\n');
@@ -92,6 +92,8 @@ var mainFunction = function(callback) {
 //Annetaan varsinaisen funktion parametsiksi callback-funktio
 mainFunction(callbackFunction);
 ```
+Esimerkissä varsinainen funktio kutsuu callback-funktiota ja välittää sille data-parametrin arvoksi callback-parametrin.
+
 Node.js-ohlmissa ei yleensä käytetä perinteistä try-catch-virheenkäsittelyä. Virheenkäsittely rakennetaan callback-funktioihin seuraavasti:
 ```javascript
 // Määritellään callback-funktio, joka saa parametrikseen virheen ja datan
@@ -123,8 +125,22 @@ console.log('seuraava tehtävä alkoi')
 //Ilmoitetaan konsolilla prosessin eteneminen
 console.log('seuraava tehtävä alkoi')
 ```
-# Call back function
 # Routing
+Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäsitössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
+Reititys voidaan koodata suoraan tai käyttää siihen sopivaa kirjastoa. Huoltotietokannassa käytetään Express-kirjastoa.
+```javascript
+const express = require('express');
+const server = express();
+
+// Lähetetään juuriosoitteesta teksti-ilmoitus
+server.get('/', function (request, response) {
+  response.send('Olet aloitussivulla');
+});
+// Lähetetään ohjesivulta teksti-ilmoitus
+server.get('/ohjeet', function (request, response) {
+  response.send('Täältä löytyvät käyttöohjeet');
+});
+```
 
 # REST
 
