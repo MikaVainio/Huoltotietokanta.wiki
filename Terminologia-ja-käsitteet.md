@@ -31,17 +31,17 @@ const server = http.createServer((request, response) => {
 Sovellus tai koodilohko, joka suorittaa toimintoja pyynnön ja siihen liittyvän vastauksen välissä. Seuraavassa esimerkissä on käytetty Express-kirjaston body-parser-middlewaren  koodia URL-osoitteen ja siihen sisältyvän käyttäjätunnuksen tulkintaan.
 ```javascript
 // Otetaan Express-kirjasto ja body-parser Middleware käyttöön
-var express = require('express');
-var bodyParser = require('body-parser');
+const express = require('express');
+const bodyParser = require('body-parser');
 
 // Luodaan palvelin Express-sovelluksena
-var server = express();
+const server = express();
 
 // Luodaan JSON-parseri
-var jsonParser = bodyParser.json();
+const jsonParser = bodyParser.json();
 
 // Luodaan application/x-www-form-urlencoded -parseri
-var urlencodedParser = bodyParser.urlencoded({ extended: false });
+const urlencodedParser = bodyParser.urlencoded({ extended: false });
 
 // Dekoodataan URL-osoitteeseen /login  tulevien POST-pyyntöjen body-osat
 server.post('/login', urlencodedParser, function (request, response) {
@@ -55,10 +55,10 @@ Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos k
 
 Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. 
 ## Callback function
-Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Seuraavassa koodikatkelmassa on kuvattu perusrakenne:
+Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
 ```javascript
 // Otetaan tiedostojenkäsittelykirjasto käyttöön
-var fs = require('fs');
+const fs = require('fs');
 
 /* Määritellään Callback-funktio, joka palauttaa tiedoston tekstinä
 tai antaa virheilmoituksen jos tiedoston luku ei onnistu
@@ -76,18 +76,21 @@ console.log("seuraava vaihe käynnistyi");
 Seuraavassa esimerkissä on kaksi tapaa lukea tiedostoa.
 ```javascript
 // Otetaan tiedostonkäsittelykirjasto käyttöön
-const fs = require('fs')
+const fs = require('fs');
 
 // Luetaan tiedosto synkronisesti muuttujaan --Blocking code
-var content = fs.readFileSync(__dirname + '/'+'README.md', 'utf-8')
+var content = fs.readFileSync(__dirname + '/README.md', 'utf-8');
 //Ilmoitetaan konsolilla prosessin eteneminen
-console.log(content)
+console.log(content);
 console.log('seuraava tehtävä alkoi')
 
-// Luetaan tiedosto asynkronisesti muuttujaan --NonBlocking code
-var content = fs.readFileSync(__dirname + '/'+'README.md', 'utf-8')
+/* Luetaan tiedosto asynkronisesti ja palautetaan sisältö
+   käyttämällä Callback-funktiota --NonBlocking code */
+   fs.readFile(__dirname + '/README.md', function (err, data) {
+      if (err) return console.error(err);
+      console.log(data.toString());
+   });
 //Ilmoitetaan konsolilla prosessin eteneminen
-console.log(content)
 console.log('seuraava tehtävä alkoi')
 ```
 # Call back function
