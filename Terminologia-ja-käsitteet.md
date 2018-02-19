@@ -83,16 +83,23 @@ var callbackFunction = function(data) {
   console.log('Huoltoilmoitus: ' + data);
 };
 
-// Määritellään varsinainen funktio, joka saa parametikseen callback-funktion
+// Määritellään varsinainen funktio, joka saa parametrikseen callback-funktion
 var mainFunction = function(callback) {
-  // Funktion toiminnot, esim. tietojen määritys (callback-funktion data-param.)
+  // Funktion toiminnot, esim. tietojen määritys (on callback-funktion data-parametri)
   callback('Öljynsuodatin vaihdettu 12.12.2017');
 };
 
 //Annetaan varsinaisen funktion parametsiksi callback-funktio
 mainFunction(callbackFunction);
 ```
-
+Node.js-ohlmissa ei yleensä käytetä perinteistä try-catch-virheenkäsittelyä. Virheenkäsittely rakennetaan callback-funktioihin seuraavasti:
+```javascript
+// Määritellään callback-funktio, joka saa parametrikseen virheen ja datan
+var callbackFunction = function(err, data) {
+  if (err) throw err; // Annetaan virheilmoitus, jos varsinainen funktio antaa virheen
+  console.log('Huoltoilmoitus: '+ data); // Suoritetaan toiminnot
+};
+```
 ## Asyncronous operations
 I/O-operaatioita varten on usein käytettävissä sekä synkroninen että asynkroninen metodi. Synkronista metodia käytettäessä operaatio suoritetaan loppuun ennen kuin siirrytään seuraavaan toimintoon. Asynkronisessa toiminnossa seuraava toiminto voidaan suorittaa heti, vaikka I/O-operaatiota ei olisi vielä saatu päätökseen. Uusimmat Node.js-versiot eivät enää salli asynkronisten toimintojen käyttöä ilman callback-funktiota.
 ```javascript
