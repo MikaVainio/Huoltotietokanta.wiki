@@ -76,14 +76,21 @@ Koodia suoritettaessa havaitaan, että ohjelma ilmoittaa ensin seuraavan vaiheen
 ### Callback-funktion yleinen malli
 Toimivan Node.js-sovelluksen kirjoittaminen ilman call-back-funktioita on lähes mahdotonta. Seuraavassa on yleinen malli:
 ```javascript
-// Määritellään callback-funktion nimi ja toiminta
-var omaCbFunktio = function(data) {
-  console.log('got data: '+data);
+// Määritellään callback-funktio, joka annetaan toisen funktion parametriksi
+// Tarkoituksena suorittaa se toisen funktion sisällä
+var callbackFunction = function(data) {
+  // Funktion toiminnot, esim. otsikko ja tiedot konsolille
+  console.log('Huoltoilmoitus: ' + data);
 };
 
-var usingItNow = function(callback) {
-  callback('get it?');
+// Määritellään varsinainen funktio, joka saa parametikseen callback-funktion
+var mainFunction = function(callback) {
+  // Funktion toiminnot, esim. tietojen määritys (callback-funktion data-param.)
+  callback('Öljynsuodatin vaihdettu 12.12.2017');
 };
+
+//Annetaan varsinaisen funktion parametsiksi callback-funktio
+mainFunction(callbackFunction);
 ```
 
 ## Asyncronous operations
