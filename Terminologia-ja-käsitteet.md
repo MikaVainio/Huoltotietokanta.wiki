@@ -70,10 +70,10 @@ fs.readFile(__dirname + '/README.md', function (err, data) {
 // Ilmoitetaan milloin seuraava vaihe ohjelmassa käynnistyy
 console.log("seuraava vaihe käynnistyi");
 ```
-
+Koodia suoritettaessa havaitaan, että ohjelma ilmoittaa ensin seuraavan vaiheen käynnistyneen ja vasta sen jälkeen konsoli-ikkunaan tulostuu README.md-tiedoston sisältö.
 
 ## Asyncronous operations
-Seuraavassa esimerkissä on kaksi tapaa lukea tiedostoa.
+I/O-operaatioita varten on usein käytettävissä sekä synkroninen että asynkroninen metodi. Synkronista metodia käytettäessä operaatio suoritetaan loppuun ennen kuin siirrytään seuraavaan toimintoon. Asynkronisessa toiminnossa seuraava toiminto voidaan suorittaa heti, vaikka I/O-operaatiota ei olisi vielä saatu päätökseen. Uusimmat Node.js-versiot eivät enää salli asynkronisten toimintojen käyttöä ilman callback-funktiota.
 ```javascript
 // Otetaan tiedostonkäsittelykirjasto käyttöön
 const fs = require('fs');
