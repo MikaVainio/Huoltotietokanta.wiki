@@ -55,7 +55,7 @@ Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos k
 
 Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. 
 ## Callback function
-Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
+Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Ne ovat funktioita, jotka voidaan antaa toisen funktion parametreiksi. Ne mahdollistava asynkronisen koodin suorittamisen. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
 ```javascript
 // Otetaan tiedostojenkäsittelykirjasto käyttöön
 const fs = require('fs');
@@ -67,10 +67,24 @@ fs.readFile(__dirname + '/README.md', function (err, data) {
    if (err) return console.error(err);
    console.log(data.toString());
 });
+
 // Ilmoitetaan milloin seuraava vaihe ohjelmassa käynnistyy
 console.log("seuraava vaihe käynnistyi");
 ```
 Koodia suoritettaessa havaitaan, että ohjelma ilmoittaa ensin seuraavan vaiheen käynnistyneen ja vasta sen jälkeen konsoli-ikkunaan tulostuu README.md-tiedoston sisältö.
+
+### Callback-funktion yleinen malli
+Toimivan Node.js-sovelluksen kirjoittaminen ilman call-back-funktioita on lähes mahdotonta. Seuraavassa on yleinen malli:
+```javascript
+// Määritellään callback-funktion nimi ja toiminta
+var omaCbFunktio = function(data) {
+  console.log('got data: '+data);
+};
+
+var usingItNow = function(callback) {
+  callback('get it?');
+};
+```
 
 ## Asyncronous operations
 I/O-operaatioita varten on usein käytettävissä sekä synkroninen että asynkroninen metodi. Synkronista metodia käytettäessä operaatio suoritetaan loppuun ennen kuin siirrytään seuraavaan toimintoon. Asynkronisessa toiminnossa seuraava toiminto voidaan suorittaa heti, vaikka I/O-operaatiota ei olisi vielä saatu päätökseen. Uusimmat Node.js-versiot eivät enää salli asynkronisten toimintojen käyttöä ilman callback-funktiota.
@@ -80,6 +94,7 @@ const fs = require('fs');
 
 // Luetaan tiedosto synkronisesti muuttujaan --Blocking code
 var content = fs.readFileSync(__dirname + '/README.md', 'utf-8');
+
 //Ilmoitetaan konsolilla prosessin eteneminen
 console.log(content);
 console.log('seuraava tehtävä alkoi')
@@ -90,6 +105,7 @@ console.log('seuraava tehtävä alkoi')
       if (err) return console.error(err);
       console.log(data.toString());
    });
+
 //Ilmoitetaan konsolilla prosessin eteneminen
 console.log('seuraava tehtävä alkoi')
 ```
