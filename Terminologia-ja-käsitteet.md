@@ -31,26 +31,66 @@ const server = http.createServer((request, response) => {
 Sovellus tai koodilohko, joka suorittaa toimintoja pyynnön ja siihen liittyvän vastauksen välissä. Seuraavassa esimerkissä on käytetty Express-kirjaston body-parser-middlewaren  koodia URL-osoitteen ja siihen sisältyvän käyttäjätunnuksen tulkintaan.
 ```javascript
 // Otetaan Express-kirjasto ja body-parser Middleware käyttöön
-var express = require('express')
-var bodyParser = require('body-parser')
+var express = require('express');
+var bodyParser = require('body-parser');
 
 // Luodaan palvelin Express-sovelluksena
-var server = express()
+var server = express();
 
 // Luodaan JSON-parseri
-var jsonParser = bodyParser.json()
+var jsonParser = bodyParser.json();
 
 // Luodaan application/x-www-form-urlencoded -parseri
-var urlencodedParser = bodyParser.urlencoded({ extended: false })
+var urlencodedParser = bodyParser.urlencoded({ extended: false });
 
 // Dekoodataan URL-osoitteeseen /login  tulevien POST-pyyntöjen body-osat
-server.post('/login', urlencodedParser, function (request, response) => {
-  if (!request.body) return response.sendStatus(400) //Virhe puuttuvasta body-osasta
-  response.send('welcome, ' + request.body.username)
-})
+server.post('/login', urlencodedParser, function (request, response) {
+  if (!request.body) return response.sendStatus(400); //Virhe puuttuvasta body-osasta
+  response.send('Tervetuloa, ' + request.body.username);
+});
 ```
-# Non blocking code
 
+# Nonblocking code
+Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos käyttäjiä on paljon, se saattaa johtaa palvelimen resurssien loppumiseen. Node.js käyttää yhtä säiettä. I/O-operaatioissa käytetään alisäikeitä, jolloin pääsäikekeen suoritus voi jatkua samalla, kun alisäie huolehtii esim. tiedoston lukemisesta palvelimen kiintolevyltä. Ohelmoija joutuu huolehtimaan siitä, että  I/O-toiminnoissa käytetään sopivia rutiineja, jotka eivät jää odottamaan alisäikeen tehtävän valmistumista. Node.js-sovelluksessa ohjelmoijan ei tarvitse huolehtia säikeistyksestä.
+
+Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. 
+## Callback function
+Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Seuraavassa koodikatkelmassa on kuvattu perusrakenne:
+```javascript
+// Otetaan tiedostojenkäsittelykirjasto käyttöön
+var fs = require('fs');
+
+/* Määritellään Callback-funktio, joka palauttaa tiedoston tekstinä
+tai antaa virheilmoituksen jos tiedoston luku ei onnistu
+*/
+fs.readFile(__dirname + '/README.md', function (err, data) {
+   if (err) return console.error(err);
+   console.log(data.toString());
+});
+// Ilmoitetaan milloin seuraava vaihe ohjelmassa käynnistyy
+console.log("seuraava vaihe käynnistyi");
+```
+
+
+## Asyncronous operations
+Seuraavassa esimerkissä on kaksi tapaa lukea tiedostoa.
+```javascript
+// Otetaan tiedostonkäsittelykirjasto käyttöön
+const fs = require('fs')
+
+// Luetaan tiedosto synkronisesti muuttujaan --Blocking code
+var content = fs.readFileSync(__dirname + '/'+'README.md', 'utf-8')
+//Ilmoitetaan konsolilla prosessin eteneminen
+console.log(content)
+console.log('seuraava tehtävä alkoi')
+
+// Luetaan tiedosto asynkronisesti muuttujaan --NonBlocking code
+var content = fs.readFileSync(__dirname + '/'+'README.md', 'utf-8')
+//Ilmoitetaan konsolilla prosessin eteneminen
+console.log(content)
+console.log('seuraava tehtävä alkoi')
+```
+# Call back function
 # Routing
 
 # REST
