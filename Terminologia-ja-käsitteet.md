@@ -7,6 +7,8 @@ Sovellusta luodaan kolmessa tasossa:
 ![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/ModelViewController.png)
 
 # Event loop
+Perinteiseen ohjelmointiin, esim. C-kieliin (C, C++ ja C#) tottuneelle Node.js-ohjelmointi tuntuu aluksi vieraalta. Ohjelmaa tehtäessä ei luoda varsinaista pääohjelmaa ja siihen liittyvää ikuista silmukkaa. Node.js on tapahtumapohjainen kieli. Siinä on ohjelmoijalle näkymätön silmukka Event loop, joka reagoi erialisiin tapahtumiin, kuten HTTP-protokollalla verkon kautta palvelimelle lähetettyihin latauspyyntöihin. Ohjelmoijan tehtävänä onkin vain luoda koodia, jossa kerrotaan, miten näihin tapahtumiin reagoidaan. 
+Sovelluskehittäjä voi halutessaan myös luoda itse omia tapahtumia. Helppoja harjoituksia löytyy [W3Schools-sivustosta](https://www.w3schools.com/nodejs/nodejs_events.asp)
 
 # HTTP protocol
 Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle eriliaisia pyyntöjä (request), joista tärkeimmät ovat:
@@ -148,7 +150,7 @@ server.get('/ohjeet', function (request, response) {
 [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)- tai RESTful-teknologian avulla mahdollistetaan tietojen vaihto palvelimen ja asiakkaan välillä. Tiedot voidaan koodata sopivaan muotoon, esimerkiksi tekstiksi, hypertekstiksi, json- tai XML-rakenteiksi. Tietojen vaihto tapahtuu pääasiassa HTTP-pyyntöjen avulla. Ne läheteään API-kutsuina. Tavallisesti palvelimeen rakennetaan reititys API-kutusille, esimerkiksi `http://www.huolto.fi/api`. Asiakasohjelmisto lähettää API-kutsun HTTP Get -pyyntönä esimerkiksi seuraavasti: `http://www.huolto.fi/api/vuosihuollot/12345` halutessaan vuosihuoltotiedot kohteesta 12345.
 
 # Module
-Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodi kirjoitetaan usein osina omiin tiedostoihinsa. Ne muodostavat omat modulinsa, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
+Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodin erilaist toiminnalliset osat kirjoitetaan usein omiin tiedostoihinsa. Ne toimivat moduleina, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
 Seuraavassa esimerkissä on on tiedosto `errormessages.js`, jonka sisältämät funktiot julkaistaan muissa moduleissa käytettäväksi.
 ```javascript
 // Julkaistaan funktiot 
@@ -164,10 +166,11 @@ module.exports = {
 }; // Julkaistavien tietojen loppu
 
 ```
-Julkaistua funktiota voidaan tämän jälkeen käyttää toisessa modulissa, esim tiedostossa `main.js`.
+Julkaistua funktiota voidaan tämän jälkeen käyttää toisessa modulissa, esim tiedostossa `main.js`. Node.js-ekosysteemiin kuuluvat valmiit kirjastot asennetaan `npm`-ohjelmalla ja niihin liittyvät riippuvuudet merkitään `package.json`-tiedostoon. Kirjastoja käytettäessä polkua ei merkitä. Omia moduleita käytettäessä polku on kirjoitettava tiedoston nimen eteen. Jos modulit ovat samassa hakemistossa, poluksi merkitään `./`.
 ```javascript
 // Käytetään modulin errormessages.js julkaistuja funktioita
 var errorMsg = require('./errormessages.js');
 console.log(errorMsg.wrongPWMessage)
 ```
-# Partial
+# View Engine
+## Partial
