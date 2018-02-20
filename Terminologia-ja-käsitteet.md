@@ -151,15 +151,23 @@ server.get('/ohjeet', function (request, response) {
 Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodi kirjoitetaan usein osina omiin tiedostoihinsa. Ne muodostavat omat modulinsa, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
 Seuraavassa esimerkissä on on tiedosto `errormessages.js`, jonka sisältämät funktiot julkaistaan muissa moduleissa käytettäväksi.
 ```javascript
-// Julkaistaan funktio 
+// Julkaistaan funktiot 
 module.exports = {
+  // Funktio, jolla tuotetaan virheilmoitus väärästä käyttäjätunnuksesta
   missingUserMessage: function() {
     return "Käyttäjätunnusta ei löydy";
   },
-
-wrongPWMessage: function() {
+  // Funktio, jolla tuotetaan virheilmoistus väärästä salasanasta
+  wrongPWMessage: function() {
     return "Salasana virheellinen";
   }
-};
+}; // Julkaistavien tietojen loppu
+
+```
+Julkaistua funktiota voidaan tämän jälkeen käyttää toisessa modulissa, esim tiedostossa `main.js`.
+```javascript
+// Käytetään modulin errormessages.js julkaistuja funktioita
+var errorMsg = require('./errormessages.js');
+console.log(errorMsg.wrongPWMessage)
 ```
 # Partial
