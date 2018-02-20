@@ -177,7 +177,7 @@ Selainkäytössä tarvitaan näkymiä tai dynaamisia web-sivuja, jotka näyttäv
 Dynaaminen sisältö luodaan muuttujien avulla. Seuraavassa esimerkissä on katkelma tiedostosta `welcome.ejs`. Se on ejs-pätteellä tallennettu html-dokumentti, johon on sijoitettu objektimuuttujan avulla käyttäjätunnus ja työmaaid:
 ```html
 <p> Tervetuloa huoltojärjestelmään <%=data.username%> </p>
-<p> Huoltokohteen ID on <%=data.id%> </p>
+<p> Seuraavan huoltokohteen ID on <%=data.id%> </p>
 ```
 Sivulle sijoitettujen muuttujien arvot määritellään sivua muodostettaessa seuraavan koodikatkelman mukaisesti:
 ```javascript
@@ -185,8 +185,9 @@ Sivulle sijoitettujen muuttujien arvot määritellään sivua muodostettaessa se
 server.set('view engine', 'ejs');
 // Määritellään Welcome URL:n toiminnoksi dynaamisen näkymän lähetys
 server.get('/Welcome', (request, response) => {
-  var data = {username:'Admin', id: 123};
-  response.render('welcome', {data: data});
+  var dynamicData = {username:'Admin', id: 123};
+  response.render('welcome', {data: dynamicData});
 });
 ```
+Express-sovelluksessa luodaan Views-hakemisto, johon .ejs-näkymätiedostot tallennetaan. Sen polkua ei anneta render-komennossa.
 ## Partial
