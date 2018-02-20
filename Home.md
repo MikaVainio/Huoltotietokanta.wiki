@@ -55,4 +55,15 @@ Komennon suorittaminen lisää `package.json`-tiedostoon riippuvuussuhteen ilmai
     "nodemon": "^1.15.0"
   }
 ```
+
+Sovelluskehittäjän kannattaa kuitenkin asentaa nodemon globaalisti, jolloin se on käytettävissä eri projekteissa. Globaali asennus tehdään komennolla `npm install nodemon -g`. Kehitteillä oleva sovellus käynnistetään komennolla `nodemon sovellus.js`. Kun sovellukseen liittyvä tiedosto tallennetaan, muutokset näkyvät asiakassovelluksessa, esim. selaimessa välittömästi. Sovelluksen uudelleenkäynnistäminen tapahtuu komennolla `rs`. Suorituksen voi pysäyttää näppäinyhdistelmällä `CTRL` `C`.
+
+### Valmistelut suuremman sovelluksen rakentamiseksi
+Express-kirjasto tarjoaa työkalun, jonka avulla voi helposti rakentaa suuremman sovelluksen vaatiman hakemistorakenteen. Työkalu on erittäin käyttökelpoinen dynaamisia web-sivuja käyttävän palvelimen luomisessa
+`npm install express-generator -g` asentaa komentopohjaisen työkalun, jolla voidaan luoda tarpeelliset hakemistot ja ottaa Express-kirjastoja käyttöön.
+
+Komennolla `express --view=ejs server` luodaan sovellus samaan hakemistoon, jossa komento annetaan. Komento luo sovelluksen hakemiston (server) siihen pääohjelman nimellä `app.js` ja s. Siirry hakemistoon komennolla `cd server`. Suorita seuraavaksi komento `npm install`.
+Viimeistele asennus komennolla `set DEBUG=server:* & npm start`.
+
+
 # Kaksi tapaa kirjoittaa koodia
