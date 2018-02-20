@@ -1,13 +1,13 @@
 # Huoltotietokanta wiki
-Huoltotietokanta on Node.js-pohjainen web/REST-palvelin, jonka avulla voidaan käsitellä PostgreSQL-tietokantaan tallennettuja huoltotietoja ja huolto-ohjeita. Asiakasohjelmistoina toimivat Android-pohjaiset NFC-sovellukset ja web-selain.
+Huoltotietokanta on Node.js-pohjainen web/REST-palvelin, jonka avulla voidaan käsitellä PostgreSQL-tietokantaan tallennettuja huoltotietoja ja huolto-ohjeita. Asiakasohjelmistoina toimivat Android-pohjaiset [NFC](https://nfc-forum.org/)-sovellukset ja web-selain.
 
 ![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/Huoltoj%C3%A4rjestelm%C3%A4.png)
 
 ## Palvelimen arkkitehtuuri
 Palvelin rakennetaan seuraavien ohjelmistojen ja kirjastojen avulla:
-* Node.js - web/REST-palvelimen javascript-ajoympäristö
-* Express - web-sovellusympäristö, jonka avulla toteutetaan useimmat midleware-toiminnot
-* Pg-promise - kirjasto PostgreSQL-tietokannan käyttöön
+* [Node.js](https://nodejs.org/en/) - web/REST-palvelimen javascript-ajoympäristö
+* [Express](https://expressjs.com/) - web-sovellusympäristö, jonka avulla toteutetaan useimmat [middleware](https://github.com/MikaVainio/Huoltotietokanta/wiki/Terminologia-ja-k%C3%A4sitteet#middleware)-toiminnot
+* [Pg-promise](https://github.com/vitaly-t/pg-promise/wiki) - kirjasto PostgreSQL-tietokannan käyttöön
 
 Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palvelimella suoritettavaa javascript-koodia varten. Siihen sisältyy oma pakettienhallintajärjestelmä `NPM`, jonka avulla asennetaan muut sovelluksen vaatimat kirjastot.
 ## Alkutoimet
