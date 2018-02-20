@@ -173,4 +173,20 @@ var errorMsg = require('./errormessages.js');
 console.log(errorMsg.wrongPWMessage)
 ```
 # View Engine
+Selainkäytössä tarvitaan näkymiä tai dynaamisia web-sivuja, jotka näyttävät tietokantapalvelimelta saadut tiedot käyttäjälle. Näkymiä voidaan käyttää myös asiakassovelluksen lähettämien tietojen näyttämiseen käyttäjälle. Node.js-ekosysteemissä voidaan käyttää useita eri kirjastoja näkymien luomiseen ja hallintaan.
+Dynaaminen sisältö luodaan muuttujien avulla. Seuraavassa esimerkissä on katkelma tiedostosta `welcome.ejs`. Se on ejs-pätteellä tallennettu html-dokumentti, johon on sijoitettu objektimuuttujan avulla käyttäjätunnus ja työmaaid:
+```html
+<p> Tervetuloa huoltojärjestelmään <%=data.username%> </p>
+<p> Huoltokohteen ID on <%=data.id%> </p>
+```
+Sivulle sijoitettujen muuttujien arvot määritellään sivua muodostettaessa seuraavan koodikatkelman mukaisesti:
+```javascript
+// Määritellään EJS View Engine
+server.set('view engine', 'ejs');
+// Määritellään Welcome URL:n toiminnoksi dynaamisen näkymän lähetys
+server.get('/Welcome', (request, response) => {
+  var data = {username:'Admin', id: 123};
+  response.render('welcome', {data: data});
+});
+```
 ## Partial
