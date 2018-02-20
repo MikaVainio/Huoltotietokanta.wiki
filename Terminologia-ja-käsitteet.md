@@ -6,6 +6,8 @@ Sovellusta luodaan kolmessa tasossa:
 
 ![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/ModelViewController.png)
 
+# Event loop
+
 # HTTP protocol
 Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle eriliaisia pyyntöjä (request), joista tärkeimmät ovat:
 * Get - sivun tai tietojen latauspyyntö asiakassovellukseen
@@ -28,7 +30,7 @@ const server = http.createServer((request, response] {
 ```
 
 # Middleware
-Sovellus tai koodilohko, joka suorittaa toimintoja pyynnön ja siihen liittyvän vastauksen välissä. Seuraavassa esimerkissä on käytetty Express-kirjaston body-parser-middlewaren  koodia URL-osoitteen ja siihen sisältyvän käyttäjätunnuksen tulkintaan.
+Sovellus tai koodilohko, joka suorittaa toimintoja HTTP-pyynnön ja siihen liittyvän vastauksen välissä. Seuraavassa esimerkissä on käytetty Express-kirjaston body-parser-middlewaren  koodia URL-osoitteen ja siihen sisältyvän käyttäjätunnuksen tulkintaan.
 ```javascript
 // Otetaan Express-kirjasto ja body-parser Middleware käyttöön
 const express = require('express');
@@ -94,7 +96,7 @@ mainFunction(callbackFunction);
 ```
 Esimerkissä varsinainen funktio kutsuu callback-funktiota ja välittää sille data-parametrin arvoksi callback-parametrin.
 
-Node.js-ohlmissa ei yleensä käytetä perinteistä try-catch-virheenkäsittelyä. Virheenkäsittely rakennetaan callback-funktioihin seuraavasti:
+Node.js-ohjelmissa ei yleensä käytetä perinteistä try-catch-virheenkäsittelyä. Virheenkäsittely rakennetaan callback-funktioihin seuraavasti:
 ```javascript
 // Määritellään callback-funktio, joka saa parametrikseen virheen ja datan
 var callbackFunction = function(err, data) {
@@ -126,7 +128,7 @@ console.log('seuraava tehtävä alkoi')
 console.log('seuraava tehtävä alkoi')
 ```
 # Routing
-Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäsitössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
+Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäristössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
 Reititys voidaan koodata suoraan tai käyttää siihen sopivaa kirjastoa. Huoltotietokannassa käytetään Express-kirjastoa.
 ```javascript
 const express = require('express');
@@ -142,8 +144,22 @@ server.get('/ohjeet', function (request, response) {
 });
 ```
 
-# REST
+# REST - Representational State Transfer
+[REST](https://en.wikipedia.org/wiki/Representational_state_transfer)- tai RESTful-teknologian avulla mahdollistetaan tietojen vaihto palvelimen ja asiakkaan välillä. Tiedot voidaan koodata sopivaan muotoon, esimerkiksi tekstiksi, hypertekstiksi, json- tai XML-rakenteiksi. Tietojen vaihto tapahtuu pääasiassa HTTP-pyyntöjen avulla. Ne läheteään API-kutsuina. Tavallisesti palvelimeen rakennetaan reititys API-kutusille, esimerkiksi `http://www.huolto.fi/api`. Asiakasohjelmisto lähettää API-kutsun HTTP Get -pyyntönä esimerkiksi seuraavasti: `http://www.huolto.fi/api/vuosihuollot/12345` halutessaan vuosihuoltotiedot kohteesta 12345.
 
 # Module
+Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodi kirjoitetaan usein osina omiin tiedostoihinsa. Ne muodostavat omat modulinsa, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
+Seuraavassa esimerkissä on on tiedosto `errormessages.js`, jonka sisältämät funktiot julkaistaan muissa moduleissa käytettäväksi.
+```javascript
+// Julkaistaan funktio 
+module.exports = {
+  missingUserMessage: function() {
+    return "Käyttäjätunnusta ei löydy";
+  },
 
+wrongPWMessage: function() {
+    return "Salasana virheellinen";
+  }
+};
+```
 # Partial
