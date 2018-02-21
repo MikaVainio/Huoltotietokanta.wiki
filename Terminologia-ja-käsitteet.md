@@ -1,3 +1,10 @@
+# Javascript
+Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen wed-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
+Javascript vaatii tulkin, joka sisältyy kaikkiin nykyaikaisiin selaimiin.
+
+# Node
+Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työoöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
+
 # MVC framework
 Sovellusta luodaan kolmessa tasossa:
 * Model (malli) - yhteydet tietovarastoihin (tietokantoihin) ja niiden vaatimat tietorakenteet
@@ -55,9 +62,9 @@ server.post('/login', urlencodedParser, function (request, response) {
 ```
 
 # Nonblocking code
-Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos käyttäjiä on paljon, se saattaa johtaa palvelimen resurssien loppumiseen. Node.js käyttää yhtä säiettä. I/O-operaatioissa käytetään alisäikeitä, jolloin pääsäikekeen suoritus voi jatkua samalla, kun alisäie huolehtii esim. tiedoston lukemisesta palvelimen kiintolevyltä. Ohelmoija joutuu huolehtimaan siitä, että  I/O-toiminnoissa käytetään sopivia rutiineja, jotka eivät jää odottamaan alisäikeen tehtävän valmistumista. Node.js-sovelluksessa ohjelmoijan ei tarvitse huolehtia säikeistyksestä.
+Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos käyttäjiä on paljon, se saattaa johtaa palvelimen resurssien loppumiseen. Node.js käyttää yhtä säiettä. Ohelmoija joutuu huolehtimaan siitä, että  I/O-toiminnoissa käytetään sopivia rutiineja, jotka eivät jää odottamaan tehtävän valmistumista, vaan ohjelman suoritus jatkuu ohjelmakoodin seuraavasta vaiheesta. Node.js-sovelluksessa ohjelmoijan ei tarvitse huolehtia säikeistyksestä.
 
-Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. 
+Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. Tähän käytetään asynkronisia I/O-operaatioita, callback-funktioita tai promise-mekanismia.
 ## Callback function
 Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Ne ovat funktioita, jotka voidaan antaa toisen funktion parametreiksi. Ne mahdollistava asynkronisen koodin suorittamisen. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
 ```javascript
