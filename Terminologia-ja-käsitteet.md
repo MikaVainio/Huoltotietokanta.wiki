@@ -1,5 +1,5 @@
 # Javascript
-Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen wed-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
+Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen web-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
 Javascript vaatii tulkin, joka sisältyy kaikkiin nykyaikaisiin selaimiin.
 
 # Node
