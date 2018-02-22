@@ -144,6 +144,8 @@ console.log('seuraava tehtävä alkoi')
 //Ilmoitetaan konsolilla prosessin eteneminen
 console.log('seuraava tehtävä alkoi')
 ```
+## Promise
+
 # Routing
 Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäristössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
 Reititys voidaan koodata suoraan tai käyttää siihen sopivaa kirjastoa. Huoltotietokannassa käytetään Express-kirjastoa.
