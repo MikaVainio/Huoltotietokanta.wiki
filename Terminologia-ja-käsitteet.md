@@ -2,8 +2,16 @@
 Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen web-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
 Javascript vaatii tulkin, joka sisältyy kaikkiin nykyaikaisiin selaimiin.
 
+# JSON
+Javascipt Object Notation on menetelmä, jolla javascipt-objektin tiedot voidaan lähettää tekstimuodossa palvelimen ja asiakkaan välillä ja tarvittaessa muuttaa takaisin objekteiksi. W3Schools-sivustossa voi tehdä [harjoituksia](https://www.w3schools.com/js/js_json_intro.asp), joiden avulla oppii nopeasti JSON:n käytön.
+# AJAX
+
+# ES6
+ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Merkittävimmät erot aikaisempiin versioihin liittyvät muuttujien määrittelyyn ja uuteen tapaan määritellä callback-funktioita ns. nuolifunktion (arrow function) avulla. ES6:n koodinkirjoitustavan ja vanhempien versioiden kirjoitustavan erot kannattaa opetella tunnistamaan. Vanha koodi toimii kuitenkin edelleen, koska javascript-versiot ova aina alaspäin yhteensopivia
+
+
 # Node
-Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työoöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
+Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työpöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
 
 # MVC framework
 Sovellusta luodaan kolmessa tasossa:
@@ -31,7 +39,7 @@ HTTP-protokollan määrittelydokumentaatio löytyy [täältä](https://tools.iet
 Node.js-pohjainen palvelin saadaan reagoimaan pyyntöön esimerkiksi seuraavan koodinkatkelman mukaisesti:
 
 ```javascript
-const server = http.createServer((request, response] {
+const server = http.createServer((request, response] => {
   response.statusCode = 200;
   response.setHeader('Content-Type', 'text/plain');
   response.end('Tässä pyydetyt tiedot\n');
