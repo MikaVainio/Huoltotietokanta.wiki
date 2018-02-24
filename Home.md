@@ -16,7 +16,7 @@ Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palv
 Harjoitus etenee vaiheittain yksinkertaisista perus HTTP-operaatioista monimutkaisempiin kokonaisuuksiin. Alussa harjoitellaan yksinkertaisen staattisia sivuja tarjoavan web-palvelimen rakentamista. Myöhemmin rakennetaan dynaamisia web-sivuja. Lopuksi luodaan palvelin, jonka sivujen sisältö luodaan tietokantaan tallennetuista tiedoista ja jota voidaan käyttää API-kutusujen avulla ilman selainta.
 
 ## Esimerkkikoodit
-Palvelinsovelluksien esimerkkikoodit löytyvät javascript-tiedostoina repositoriosa. Kuhunkin tiedostoon liitty saman niminen md-tiedosto, jossa on kerrottu palvelimen toiminnasta ja koodiin liittyvistä yksityiskohdista.
+Palvelinsovelluksien esimerkkikoodit löytyvät javascript-tiedostoina repositoriosta. Kuhunkin tiedostoon liitty saman niminen md-tiedosto, jossa on kerrottu palvelimen toiminnasta ja koodiin liittyvistä yksityiskohdista.
 
 ## Esitiedot
 Harjoitusten tekeminen edellyttää perustietoja HTML-, Javascript- ja SQL-kielestä sekä CSS-tyylitiedostoista. Ne voi halutessaan kerrata esim. [W3Schools-sivustosta](https://www.w3schools.com/default.asp).
