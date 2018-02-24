@@ -58,3 +58,4 @@ const serviceTech = {name: 'Jakke Jäynä', id: 15};
 serviceTech.name = 'Jakke Hyväusko';
 console.log(serviceTech);
 ```
+> Älä yritä kirjoittaa liian hienoa koodia. Tee kaikesta niin yksinkertaista kuin mahdollista. Siirry käyttämään hienouksia, kuten callback-funktioita, vasta sitten, kun niille on todellista tarvetta.
