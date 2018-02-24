@@ -180,6 +180,25 @@ console.log('seuraava tehtävä alkoi')
 console.log('seuraava tehtävä alkoi')
 ```
 ## Promise
+Monimutkaisessa sovelluksessa saatta olla useita kymmeniä callback-funtioita, joista osa on sisäkkäisiä. Koodista tulee vaikeasti luettavaa ja muutosten tekeminen saattaa muuttua painajaiseksi. Tällaisesta ohjelmasta käytetään yleisesti termiä callback hell. Uusimmissa javascript-ohjelmissa on käytetty promise-objektia liiallisten callback-funktioiden välttämiseksi. Seuraavassa koodikatkelmassa on esimerkki:
+
+```javascript
+// Luodaan promise-objkti
+const promise = new Promise((resolve, reject) => {
+// Tehdään jotain aikaavievää...
+// Tutkitaan onnistuiko tehtävä
+if (success) {
+  resolve(value); // Palautetaan arvo
+  }
+else {
+  reject(error); // Annetaan virheilmoitus
+  }
+});
+
+// Käytetään promise-objektia
+promise.then(result => console.log('Tulokseksi saatiin ${result}'));
+
+```
 
 # Routing
 Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäristössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
