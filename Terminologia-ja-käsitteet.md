@@ -1,14 +1,49 @@
 # Javascript
-Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen web-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
+Ohjelmointikieli, joka on alunperin suunniteltu selainten ohjelmointikieleksi. Se soveltuu sekä funktionaaliseen ohjelmointiin että olio-ohjelmointiin. Kielen ensisijaisena tarkoituksena on ollut reagoida käyttäjän tekemiin toimintoihin, kuten hiiren painamiseen web-sivun elementin päällä. Lisäksi sen avulla on ollut mahdollista siirtää suuri osa web-sovelluksen koodista asiakaslaitteen suoritettavaksi. 
 Javascript vaatii tulkin, joka sisältyy kaikkiin nykyaikaisiin selaimiin.
 
 # JSON
-Javascipt Object Notation on menetelmä, jolla javascipt-objektin tiedot voidaan lähettää tekstimuodossa palvelimen ja asiakkaan välillä ja tarvittaessa muuttaa takaisin objekteiksi. W3Schools-sivustossa voi tehdä [harjoituksia](https://www.w3schools.com/js/js_json_intro.asp), joiden avulla oppii nopeasti JSON:n käytön.
+Javascipt Object Notation on tietorakenne, jonka avulla javascipt-objektin tiedot voidaan lähettää tekstimuodossa palvelimen ja asiakkaan välillä ja tarvittaessa muuttaa takaisin objekteiksi. W3Schools-sivustossa voi tehdä [harjoituksia](https://www.w3schools.com/js/js_json_intro.asp), joiden avulla oppii nopeasti JSON:n käytön.
+```javascript
+// Ludoaan javascipt-olio
+const jsObject = { "id":12345, "tech":"Jakke Jäynä" }; //JSON käyttää lainausmerkkejä (")
+// Luodaan javascipt-oliosta JSON-olio
+const asJson = JSON.stringify(jsObject);
+// Javascipt-olion luonti JSON-oliosta
+const asJsObject = JSON.parse(asJson);
+```
 # AJAX
+Asynchronous JavaScript And XML on mentelämä, jossa tiedonsiirto asiakkaan ja palvelimen välillä tapahtuu XML-muodossa. Se tarjoaa paremmat mahdollisuudet monimutkaisten tietorakenteiden määrittelemiseen ja tietotyyppien kuvaamiseen. AJAX-menetelmää voi opiskella [W3Schools:n AJAX-sivuilla](https://www.w3schools.com/js/js_ajax_intro.asp).
+## XML
+Extensible Markup Language on esitystapa, jonka avulla voidaan kuvata rakenteista tietoa. 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<history> <!-- XML-tiedoston juurielementti -->
+  <service date="12/11/2017"> <!-- päiväys attribuuttina -->
+    <tech>Jakke Jäynä</tech> <!-- Huoltajan nimi elementtinä -->
+    <client>Mähönen Oy</client>
+  </service>
+  <service date="05/01/2018">
+    <tech>Jakke Jäynä</tech>
+    <client>Mähönen Oy</client>
+  </service>
+</history>
+```
+Elementtien tietotyypit ja niiden arvoja koskevat lisämääritykset voidaan kuvata erillisessä xsd-päätteisessä schema-tiedostossa:
+```xml
+<xs:element name="service">
 
+<xs:complexType>
+  <xs:sequence>
+    <xs:element name="tech" type="xs:string"/>
+    <xs:element name="client" type="xs:string"/>
+  </xs:sequence>
+</xs:complexType>
+
+</xs:element>
+```
 # ES6
 ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Merkittävimmät erot aikaisempiin versioihin liittyvät muuttujien määrittelyyn ja uuteen tapaan määritellä callback-funktioita ns. nuolifunktion (arrow function) avulla. ES6:n koodinkirjoitustavan ja vanhempien versioiden kirjoitustavan erot kannattaa opetella tunnistamaan. Vanha koodi toimii kuitenkin edelleen, koska javascript-versiot ova aina alaspäin yhteensopivia
-
 
 # Node
 Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työpöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
