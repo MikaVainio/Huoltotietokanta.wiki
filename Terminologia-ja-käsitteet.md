@@ -6,11 +6,15 @@ Javascript vaatii tulkin, joka sisältyy kaikkiin nykyaikaisiin selaimiin.
 Javascipt Object Notation on tietorakenne, jonka avulla javascipt-objektin tiedot voidaan lähettää tekstimuodossa palvelimen ja asiakkaan välillä ja tarvittaessa muuttaa takaisin objekteiksi. W3Schools-sivustossa voi tehdä [harjoituksia](https://www.w3schools.com/js/js_json_intro.asp), joiden avulla oppii nopeasti JSON:n käytön.
 ```javascript
 // Ludoaan javascipt-olio
-const jsObject = { "id":12345, "tech":"Jakke Jäynä" }; //JSON käyttää lainausmerkkejä (")
+const jsObject = { id:12345, tech:'Jakke Jäynä' }; // huom. puolilainausmerkit
 // Luodaan javascipt-oliosta JSON-olio
 const asJson = JSON.stringify(jsObject);
+console.log('JSON näyttää tältä: ' + asJson); // JSON-käyttää lainausmerkkejä
 // Javascipt-olion luonti JSON-oliosta
 const asJsObject = JSON.parse(asJson);
+// Tutkitaan olion ominaisuuksia
+console.log('Takaisin js-objektiksi; id-ominaisuus on ' + asJsObject.id +
+' ja tech-ominaisuus on ' + asJsObject.tech);
 ```
 # AJAX
 Asynchronous JavaScript And XML on mentelämä, jossa tiedonsiirto asiakkaan ja palvelimen välillä tapahtuu XML-muodossa. Se tarjoaa paremmat mahdollisuudet monimutkaisten tietorakenteiden määrittelemiseen ja tietotyyppien kuvaamiseen. AJAX-menetelmää voi opiskella [W3Schools:n AJAX-sivuilla](https://www.w3schools.com/js/js_ajax_intro.asp).
@@ -221,7 +225,7 @@ server.get('/ohjeet', function (request, response) {
 [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)- tai RESTful-teknologian avulla mahdollistetaan tietojen vaihto palvelimen ja asiakkaan välillä. Tiedot voidaan koodata sopivaan muotoon, esimerkiksi tekstiksi, hypertekstiksi, json- tai XML-rakenteiksi. Tietojen vaihto tapahtuu pääasiassa HTTP-pyyntöjen avulla. Ne läheteään API-kutsuina. Tavallisesti palvelimeen rakennetaan reititys API-kutusille, esimerkiksi `http://www.huolto.fi/api`. Asiakasohjelmisto lähettää API-kutsun HTTP Get -pyyntönä esimerkiksi seuraavasti: `http://www.huolto.fi/api/vuosihuollot/12345` halutessaan vuosihuoltotiedot kohteesta 12345.
 
 # Module
-Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodin erilaist toiminnalliset osat kirjoitetaan usein omiin tiedostoihinsa. Ne toimivat moduleina, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
+Web/REST-palvelin on laaja kokonaisuus. Ohjelmakoodia ei ole järkevää kirjoittaa yhteen tiedostoon. Koodin erilaiset toiminnalliset osat kirjoitetaan usein omiin tiedostoihinsa. Ne toimivat moduleina, joihin kirjoitettua koodia hyödynnetään `require()`-viittauksilla. Modulia ei kuitenkaan voi käyttää, ellei sitä tai sen sisältämiä koodirakenteita julkaista. Julkaiseminen tapahtuu `module.exports`-komennolla.
 Seuraavassa esimerkissä on on tiedosto `errormessages.js`, jonka sisältämät funktiot julkaistaan muissa moduleissa käytettäväksi.
 ```javascript
 // Julkaistaan funktiot 
