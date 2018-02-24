@@ -12,6 +12,15 @@ Palvelin rakennetaan seuraavien ohjelmistojen ja kirjastojen avulla:
 
 Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palvelimella suoritettavaa javascript-koodia varten. Siihen sisältyy oma pakettienhallintajärjestelmä `NPM`, jonka avulla asennetaan muut sovelluksen vaatimat kirjastot.
 
+# Harjoituksen eteneminen
+Harjoitus etenee vaiheittain yksinkertaisista perus HTTP-operaatioista monimutkaisempiin kokonaisuuksiin. Alussa harjoitellaan yksinkertaisen staattisia sivuja tarjoavan web-palvelimen rakentamista. Myöhemmin rakennetaan dynaamisia web-sivuja. Lopuksi luodaan palvelin, jonka sivujen sisältö luodaan tietokantaan tallennetuista tiedoista ja jota voidaan käyttää API-kutusujen avulla ilman selainta.
+
+## Esimerkkikoodit
+Palvelinsovelluksien esimerkkikoodit löytyvät javascript-tiedostoina repositoriosa. Kuhunkin tiedostoon liitty saman niminen md-tiedosto, jossa on kerrottu palvelimen toiminnasta ja koodiin liittyvistä yksityiskohdista.
+
+## Esitiedot
+Harjoitusten tekeminen edellyttää perustietoja HTML-, Javascript- ja SQL-kielestä sekä CSS-tyylitiedostoista. Ne voi halutessaan kerrata esim. [W3Schools-sivustosta](https://www.w3schools.com/default.asp).
+
 # Vanha ja uusi tapa kirjoittaa koodia
 Ensimmäisiä kertoja javascipt-kieleen tutustuva ohjelmoija saattaa hämmästellä verkosta ladattujen esimerkkien kirjoitusasujen erilaisuutta. Tämä johtuu siitä, että kielen kirjoitustapaa on muutettu [ES6-spesifikaatiossa](https://github.com/MikaVainio/Huoltotietokanta/wiki/Terminologia-ja-k%C3%A4sitteet#es6). Siinä on pyritty yksinkertaistamaan koodin kirjoittamista. Seuraavassa koodikatkelmassa on kuvattu merkittävimpiä eroja.
 ```javascript
