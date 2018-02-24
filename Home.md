@@ -13,4 +13,35 @@ Palvelin rakennetaan seuraavien ohjelmistojen ja kirjastojen avulla:
 Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palvelimella suoritettavaa javascript-koodia varten. Siihen sisältyy oma pakettienhallintajärjestelmä `NPM`, jonka avulla asennetaan muut sovelluksen vaatimat kirjastot.
 
 # Vanha ja uusi tapa kirjoittaa koodia
-Ensimmäisiä kertoja javascipt-kieleen tutustuva ohjelmoija saattaa hämmästellä verkosta ladattujen esimerkkien kirjoitusasujen erilaisuutta. Tämä johtuu siitä, että kielen kirjoitustapaa on muutettu E
+Ensimmäisiä kertoja javascipt-kieleen tutustuva ohjelmoija saattaa hämmästellä verkosta ladattujen esimerkkien kirjoitusasujen erilaisuutta. Tämä johtuu siitä, että kielen kirjoitustapaa on muutettu [ES6-spesifikaatiossa](https://github.com/MikaVainio/Huoltotietokanta/wiki/Terminologia-ja-k%C3%A4sitteet#es6). Siinä on pyritty yksinkertaistamaan koodin kirjoittamista. Seuraavassa koodikatkelmassa on kuvattu merkittävimpiä eroja.
+```javascript
+// Muuttujat
+
+// Vanha tapa
+var tech = 'Jakke Jäynä'
+
+// Uusi tapa
+const serviceTech = 'Jakke Jäynä' // Muuttujaa ei muuteta jälkeenpäin (vakio)
+let serviceTime = 0 // Muuttujan arvoa muutetaan myöhemmin
+// Merkkijonomuuttujan arvo voidaan sijoittaa `-merkkien sisälle, jolloin erikoimerkkejä (',",\) ei tulkita
+const textString = `it's a cold day and Jakke 'the lunatic' Jäynä is coding`
+
+// Callback funktiot
+
+// Vanha tapa
+fs.readFile(__dirname + '/README.md', function (err, data) {
+   if (err) return console.error(err);
+   console.log(data.toString());
+});
+
+// Uusi tapa nuolifunktiota käyttäen
+fs.readFile(__dirname + '/README.md', (err, data) => {
+   if (err) return console.error(err);
+   console.log(data.toString());
+});
+```
+Edellisessä esimerkissä määriteltiin muuttuja `const`-määreellä. Sen arvoa ei voi muuttaa jälkikäteen, koska muuttuja on todellisuudessa vakio (constant). Jos muuttuja tai vakio on objekti, sen **ominaisuuksien** arvoja voi muuttaa (mutatointi).
+```javascript
+const serviceTech = {name: 'Jakke Jäynä', id: 15};
+serviceTech.name = 'Jakke Hyväusko'
+```
