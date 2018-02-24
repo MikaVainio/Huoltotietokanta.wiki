@@ -183,7 +183,7 @@ console.log('seuraava tehtävä alkoi')
 Monimutkaisessa sovelluksessa saatta olla useita kymmeniä callback-funtioita, joista osa on sisäkkäisiä. Koodista tulee vaikeasti luettavaa ja muutosten tekeminen saattaa muuttua painajaiseksi. Tällaisesta ohjelmasta käytetään yleisesti termiä callback hell. Uusimmissa javascript-ohjelmissa on käytetty promise-objektia liiallisten callback-funktioiden välttämiseksi. Seuraavassa koodikatkelmassa on esimerkki:
 
 ```javascript
-// Luodaan promise-objkti
+// Luodaan promise-objekti
 const promise = new Promise((resolve, reject) => {
 // Tehdään jotain aikaavievää...
 // Tutkitaan onnistuiko tehtävä
@@ -262,3 +262,7 @@ server.get('/Welcome', (request, response) => {
 ```
 Express-sovelluksessa luodaan Views-hakemisto, johon .ejs-näkymätiedostot tallennetaan. Sen polkua ei anneta render-komennossa.
 ## Partial
+Sivuilla on usein toistuvia osia, kuten navigointiin tarvittava valikko. Sitä ei kannata kirjoittaa jokaiseen näkymään erikseen, vaan se voidaan tallentaa omana tiedostonaan Views-hakemistoon ja viitata tähän tiedostoon näkymässä.
+```html
+<% include /menus/mainmenu %>
+```
