@@ -52,6 +52,9 @@ fs.readFile(__dirname + '/README.md', (err, data) => {
 ```
 Edellisessä esimerkissä määriteltiin muuttuja `const`-määreellä. Sen arvoa ei voi muuttaa jälkikäteen, koska muuttuja on todellisuudessa vakio (constant). Jos muuttuja tai vakio on objekti, sen **ominaisuuksien** arvoja voi muuttaa (mutatointi).
 ```javascript
+// Määritellään vakio serviceTech
 const serviceTech = {name: 'Jakke Jäynä', id: 15};
-serviceTech.name = 'Jakke Hyväusko'
+// Muutetaan  ominaisuutta name (mutatoidaan oliota)
+serviceTech.name = 'Jakke Hyväusko';
+console.log(serviceTech);
 ```
