@@ -12,4 +12,5 @@ Palvelin rakennetaan seuraavien ohjelmistojen ja kirjastojen avulla:
 
 Node.js on Google Chrome V8 -moottoriin perustuva javascript ajoympäristö palvelimella suoritettavaa javascript-koodia varten. Siihen sisältyy oma pakettienhallintajärjestelmä `NPM`, jonka avulla asennetaan muut sovelluksen vaatimat kirjastot.
 
-# Kaksi tapaa kirjoittaa koodia
+# Vanha ja uusi tapa kirjoittaa koodia
+Ensimmäisiä kertoja javascipt-kieleen tutustuva ohjelmoija saattaa hämmästellä verkosta ladattujen esimerkkien kirjoitusasujen erilaisuutta. Tämä johtuu siitä, että kielen kirjoitustapaa on muutettu E
