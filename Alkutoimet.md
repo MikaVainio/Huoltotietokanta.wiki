@@ -1,4 +1,10 @@
-## Pienen sovelluksen vaatimat alkutoimet
+# Kehitysympäristön luominen
+Koodin kirjoittamiseen tarvitaan sopiva editori, esimerkiksi [Atom](https://atom.io/) tai VisualStudio. Lisäksi tarvitaan versionhallintaan, dokumentointiin ja projektinhallintaan soveltuvat työkalut. Harjoituksessa näihin tehtäviin käytetään [Github Desktop](https://desktop.github.com/) -sovellusta.
+
+## HTTP-pyyntöjen testaaminen
+HTTP-pyyntöjen lähettämiseen ja niihin saatujen vastausten lukemiseen voidaan käyttää [cURL](https://curl.haxx.se/)-sovellusta tai graafisella käyttöliittymällä varustettua [Postman](https://www.getpostman.com/apps)-ohjelmaa. Harjoituksessa käytetään Postman-sovellusta. Sen voi myös asentaa Chrome-laajennuksena.
+
+# Pienen sovelluksen vaatimat alkutoimet
 Ensin asennetaan Node.js kehittäjäyhteisön [lataussivulta](https://nodejs.org/en/). Asennuksen jälkeen otetaan käyttöön muut tarvittavat kirjastot NPM-pakettiehallinnan avulla. Node.js lisää NPM-pakettienhallinnan tietokoneeseen.
 
 Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan kehitysympäristössä, kuten Visual Studiossa tai Atom-editorissa. Hakemistoon luodaan sovellusta varten javascript.tiedosto, esim. `server.js`.
@@ -45,7 +51,7 @@ Komennon suorittaminen lisää `package.json`-tiedostoon riippuvuussuhteen ilmai
 
 Sovelluskehittäjän kannattaa kuitenkin asentaa nodemon globaalisti, jolloin se on käytettävissä eri projekteissa. Globaali asennus tehdään komennolla `npm install nodemon -g`. Kehitteillä oleva sovellus käynnistetään komennolla `nodemon sovellus.js`. Kun sovellukseen liittyvä tiedosto tallennetaan, muutokset näkyvät asiakassovelluksessa, esim. selaimessa välittömästi. Sovelluksen uudelleenkäynnistäminen tapahtuu komennolla `rs`. Suorituksen voi pysäyttää näppäinyhdistelmällä `CTRL` `C`.
 
-### Valmistelut suuremman sovelluksen rakentamiseksi
+# Valmistelut suuremman sovelluksen rakentamiseksi
 Express-kirjasto tarjoaa työkalun, jonka avulla voi helposti rakentaa suuremman sovelluksen vaatiman hakemistorakenteen. Työkalu on erittäin käyttökelpoinen dynaamisia web-sivuja käyttävän palvelimen luomisessa.
 Komento `npm install express-generator -g` asentaa komentopohjaisen työkalun, jolla voidaan luoda tarpeelliset hakemistot ja ottaa Express-kirjastoja käyttöön.
 
