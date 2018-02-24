@@ -55,7 +55,9 @@ Sovelluskehittäjän kannattaa kuitenkin asentaa nodemon globaalisti, jolloin se
 Express-kirjasto tarjoaa työkalun, jonka avulla voi helposti rakentaa suuremman sovelluksen vaatiman hakemistorakenteen. Työkalu on erittäin käyttökelpoinen dynaamisia web-sivuja käyttävän palvelimen luomisessa.
 Komento `npm install express-generator -g` asentaa komentopohjaisen työkalun, jolla voidaan luoda tarpeelliset hakemistot ja ottaa Express-kirjastoja käyttöön.
 
-Komennolla `express --view=ejs server` luodaan sovellus samaan hakemistoon, jossa komento annetaan. Komento luo sovelluksen hakemiston (server) siihen pääohjelman nimellä `app.js`. Siirry hakemistoon komennolla `cd server`. Suorita seuraavaksi komento `npm install`.
+Komennolla `express --view=ejs server` luodaan sovellus samaan hakemistoon, jossa komento annetaan. Komento luo sovelluksen hakemiston (server) siihen pääohjelman nimellä `app.js`. Se käyttää [näkymien](https://github.com/MikaVainio/Huoltotietokanta/wiki/Terminologia-ja-k%C3%A4sitteet#view-engine) luontiin EJS-kirjastoa.
+
+Siirry seuraavaksi komennon luomaan hakemistoon komennolla `cd server`. Suorita seuraavaksi komento `npm install`.
 Viimeistele asennus komennolla `set DEBUG=server:* & npm start`.
 
 Sovellus käynnistyy ja kuuntelee TCP-porttia 3000. Sovelluksen toiminnan voi tarkistaa selaimella osoitteesta `//localhost:3000/`
