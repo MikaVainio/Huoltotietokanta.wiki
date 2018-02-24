@@ -32,7 +32,8 @@ var tech = 'Jakke Jäynä'
 // Uusi tapa
 const serviceTech = 'Jakke Jäynä' // Muuttujaa ei muuteta jälkeenpäin (vakio)
 let serviceTime = 0 // Muuttujan arvoa muutetaan myöhemmin
-// Merkkijonomuuttujan arvo voidaan sijoittaa `-merkkien sisälle, jolloin erikoimerkkejä (',",\) ei tulkita
+// Merkkijonomuuttujan arvo voidaan sijoittaa `-merkkien sisälle,
+// jolloin erikoimerkkejä (esim. ', ", \ tai /) ei tulkita
 const textString = `it's a cold day and Jakke 'the lunatic' Jäynä is coding`
 
 // Callback funktiot
