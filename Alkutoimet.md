@@ -7,7 +7,7 @@ HTTP-pyyntöjen lähettämiseen ja niihin saatujen vastausten lukemiseen voidaan
 # Pienen sovelluksen vaatimat alkutoimet
 Ensin asennetaan Node.js kehittäjäyhteisön [lataussivulta](https://nodejs.org/en/). Asennuksen jälkeen otetaan käyttöön muut tarvittavat kirjastot NPM-pakettiehallinnan avulla. Node.js lisää NPM-pakettienhallinnan tietokoneeseen.
 
-Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan kehitysympäristössä, kuten Visual Studiossa tai Atom-editorissa. Hakemistoon luodaan sovellusta varten javascript.tiedosto, esim. `server.js`.
+Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan kehitysympäristössä, kuten Visual Studiossa tai Atom-editorissa. Hakemistoon luodaan sovellusta varten javascript-tiedosto, esim. `server.js`.
 
 Sovelluksen vaatimat kirjastot (riippuvuudet) määritellään `package.json` tiedostoon. Se luodaan komentokehotteesta tai kehitysympäristön terminaali-ikkunasta komennolla `npm init` Komento kysyy käyttäjältä sovellusta koskevat perustiedot. Komennon tarkempi dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/init).
 
