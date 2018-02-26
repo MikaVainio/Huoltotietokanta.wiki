@@ -206,6 +206,7 @@ else {
 promise.then(result => console.log('Tulokseksi saatiin ${result}'));
 
 ```
+> ES2017-spesifikaation mukaisessa javascript-koodissa ohjelmoija voi luoda omia asynkronisia funktioita. Yksinkertainen esimerkki löytyy [täältä](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
 # Routing
 Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäristössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
@@ -267,7 +268,7 @@ server.get('/Welcome', (request, response) => {
   response.render('welcome', {data: dynamicData});
 });
 ```
-Express-sovelluksessa luodaan Views-hakemisto, johon .ejs-näkymätiedostot tallennetaan. Sen polkua ei anneta render-komennossa.
+Express-sovelluksessa luodaan Views-hakemisto, johon .ejs-näkymätiedostot tallennetaan. Sen polkua ei anneta `render`-komennossa.
 ## Partial
 Sivuilla on usein toistuvia osia, kuten navigointiin tarvittava valikko. Sitä ei kannata kirjoittaa jokaiseen näkymään erikseen, vaan se voidaan tallentaa omana tiedostonaan Views-hakemistoon ja viitata tähän tiedostoon näkymässä.
 ```html
