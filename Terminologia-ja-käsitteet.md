@@ -186,6 +186,8 @@ console.log('seuraava tehtävä alkoi')
 //Ilmoitetaan konsolilla prosessin eteneminen
 console.log('seuraava tehtävä alkoi')
 ```
+> ES2017-spesifikaation mukaisessa javascript-koodissa ohjelmoija voi luoda omia asynkronisia funktioita. Yksinkertainen esimerkki löytyy [täältä](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function).
+
 ## Promise
 Monimutkaisessa sovelluksessa saatta olla useita kymmeniä callback-funtioita, joista osa on sisäkkäisiä. Koodista tulee vaikeasti luettavaa ja muutosten tekeminen saattaa muuttua painajaiseksi. Tällaisesta ohjelmasta käytetään yleisesti termiä callback hell. Uusimmissa javascript-ohjelmissa on käytetty promise-objektia liiallisten callback-funktioiden välttämiseksi. Seuraavassa koodikatkelmassa on esimerkki:
 
@@ -206,7 +208,6 @@ else {
 promise.then(result => console.log('Tulokseksi saatiin ${result}'));
 
 ```
-> ES2017-spesifikaation mukaisessa javascript-koodissa ohjelmoija voi luoda omia asynkronisia funktioita. Yksinkertainen esimerkki löytyy [täältä](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
 # Routing
 Web-sovelluksessa tarvitaan reitit www-sivuihin tai API-kutsujen URL-osoitteisiin. Näitä kutsutaan Node.js ympäristössä reiteiksi (route). Kun käyttäjä kirjoittaa selaimen osoiteriville osoitteen tai asiakassovellus lähettää pyynnön johonkin URL-osoiteeseen, palvelimen on annettava siihen liittyvän sivu tai dynaaminen sisältö.
