@@ -49,7 +49,8 @@ Elementtien tietotyypit ja niiden arvoja koskevat lisämääritykset voidaan kuv
 </xs:element>
 ```
 # ES6
-ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Merkittävimmät erot aikaisempiin versioihin liittyvät muuttujien määrittelyyn ja uuteen tapaan määritellä callback-funktioita ns. nuolifunktion (arrow function) avulla. ES6:n koodinkirjoitustavan ja vanhempien versioiden kirjoitustavan erot kannattaa opetella tunnistamaan. Vanha koodi toimii kuitenkin edelleen, koska javascript-versiot ova aina alaspäin yhteensopivia
+ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Merkittävimmät erot aikaisempiin versioihin liittyvät muuttujien määrittelyyn ja uuteen tapaan määritellä callback-funktioita ns. nuolifunktion (arrow function) avulla. ES6:n koodinkirjoitustavan ja vanhempien versioiden kirjoitustavan erot kannattaa opetella tunnistamaan. Vanha koodi toimii kuitenkin edelleen, koska javascript-versiot ova aina alaspäin yhteensopivia.
+> ES6 on vuodelta 2015. Tämän jälkeen versionumeroina on ryhdytty käyttämään vuosilukuja. Viimeisin versio on ES2017.
 
 # Node
 Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työpöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
