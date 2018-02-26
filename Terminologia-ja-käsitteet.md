@@ -17,7 +17,7 @@ console.log('Takaisin js-objektiksi; id-ominaisuus on ' + asJsObject.id +
 ' ja tech-ominaisuus on ' + asJsObject.tech);
 ```
 # jQuery
-Javascript-kirjasto, jonka avulla voidaan nopeuttaa sovelluskehitystä. Kirjaston funktioilla voidaan muokata HTML-dokumenttien rakennetta ja sisältöä. Se sovelultuu myös CSS-määritysten muokkaamiseen, tietojen vaihtoon selaimen ja palvelimen välillä XML-muodossa (AJAX). W3Schools [jQuery](https://www.w3schools.com/jquery/default.asp)-sivuilla voi opiskella perusteet.
+Javascript-kirjasto, jonka avulla voidaan nopeuttaa sovelluskehitystä. Kirjaston funktioilla voidaan muokata HTML-dokumenttien rakennetta ja sisältöä. Se sovelultuu myös CSS-määritysten muokkaamiseen, tietojen vaihtoon selaimen ja palvelimen välillä XML-muodossa (AJAX). [W3Schools:n jQuery](https://www.w3schools.com/jquery/default.asp)-sivuilla voi opiskella perusteet.
 # AJAX
 Asynchronous JavaScript And XML on mentelämä, jossa tiedonsiirto asiakkaan ja palvelimen välillä tapahtuu XML-muodossa. Se tarjoaa paremmat mahdollisuudet monimutkaisten tietorakenteiden määrittelemiseen ja tietotyyppien kuvaamiseen. AJAX-menetelmää voi opiskella [W3Schools:n AJAX-sivuilla](https://www.w3schools.com/js/js_ajax_intro.asp).
 ## XML
