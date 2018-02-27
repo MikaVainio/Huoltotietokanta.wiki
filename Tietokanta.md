@@ -9,3 +9,7 @@ Harjoituksen tietokannan taulujen avulla ylläpidetään huoltoteknikoiden (tech
 Taulun perusavain tech_id on laskuri. Taulua päivitetään web-sivun avulla. Teknikon tietoina ovat etunimi, sukunimi ja henkilön valokuva.
 ### Asiakas (client) 
 Asiakas-taulun perusavain client_id  on laskuri. Muina tietoina tallennetaan asiakkaan nimi ja osoitetiedot. Tietoja ylläpidetään web-sivun avulla.
+### Huoltokohde (service target)
+Huoltokohteen perusavain target_id on laskuri. Taulussa on viiteavain Asiakas-tauluun (client_id). Muina tietoina tauluun tallennetaan web-liittymästä huoltokohteen nimi (name), kuvaus (description), paikkatieto (latitude ja longitude).
+### Piirustus (blue print)
+Piirustustaulun perusavaimena (blue_print_id) on merkkijono. Se tallennetaan myös NFC-tunnisteeseen tai QR-koodiin, jonka lukemalla saadaan huolto-kohteen eri osien ja komponenttien piirustukset. Nämä tunnisteet on kiinnitetty huoltokohteeseen, jolloin huototeknikko saa nopeasti ja näppäilemättä tarvitsemansa piirustukset tai huolto-ohjeet tablet-tietokoneeseen tai älypuhelimeensa. Muina tietoina on piirustuksen nimiö tai ohjeen nimi (name) sekä lyhyt sanallinen kuvaus (description). Varsinainen piirustus tai ohje on tallennettu tauluun PDF-tiedostona (drawing). Taulussa on lisäksi viiteavain Huoltokohde-tauluun (target_id).
