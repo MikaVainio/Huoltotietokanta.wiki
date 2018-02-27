@@ -1,0 +1,2 @@
+# PostgreSQL
+Harjoituksen tietokantana käytetään PostgreSQL v. 10 palvelimelle luotua tietokantaa. Tietokannan käsitemalli on luotu valmiiksi. Sen perusteella luodaan sovelluksen tietokanta. PostgreSQL-jakelun voi valita vapaasti. Eräs vaihtoehto on [EDB](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads). Toisena vaihtoehtona voi käyttää 2ndQuadrant-jakelua. Sille ei ole suoraa lataussivua, mutta sen saa ladattua yhdessä Orange datamining -sovelluksen kanssa [täältä](https://www.2ndquadrant.com/en/resources/2uda/).
