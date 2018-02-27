@@ -5,3 +5,7 @@ Harjoituksen tietokantana käytetään PostgreSQL v. 10 palvelimelle luotua tiet
 
 ## Tietokannan taulut
 Harjoituksen tietokannan taulujen avulla ylläpidetään huoltoteknikoiden (tech), asiakkaiden (client) ja huoltokohteiden (service target) tietoja. Huoltotyöt raportoidaan lisäämällä tietueita raporttitauluun (report). Huoltotöissä tarvittavat piirustukset ja ohjeet on tallennettu piirustukset-tauluun (blue print). Huoltoteknikot hakeva piirustuksia ja huolto-ohjeita pääasiassa lukemalla NFC-tunnisteita tai QR-koodeja tablet-tietokoneella tai älypuhelimella. Piirustukset ja ohjeet on tallennettu PDF-tiedostoina suoraan tietokantaan.
+### Huoltoteknikko (tech)
+Taulun perusavain tech_id on laskuri. Taulua päivitetään web-sivun avulla. Teknikon tietoina ovat etunimi, sukunimi ja henkilön valokuva.
+### Asiakas (client) 
+Asiakas-taulun perusavain client_id  on laskuri. Muina tietoina tallennetaan asiakkaan nimi ja osoitetiedot. Tietoja ylläpidetään web-sivun avulla.
