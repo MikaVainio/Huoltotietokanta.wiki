@@ -3,6 +3,7 @@ Javascript on ns. loosely typed -kieli. Muuttujien tietotyyppejä ei määritell
 ## Yksinkertaiset tietotyypit
 Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (skalaarit).
 
-|Tietotyyppi|Muuttujan määrittely ja sijoituslause|
----------------------------------------------------
-|Kokonaisluku|`let kokonaisluku = 10`|
+| Tietotyyppi |Muuttujan määrittely ja sijoituslause |
+|-------------|------------------------------------- |
+| Kokonaisluku | `let kokonaisluku = 10` |
+| Liukuluku | `let liukuluku = 3.1415` |
