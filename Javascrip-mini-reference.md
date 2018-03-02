@@ -10,6 +10,10 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (skala
 | Totuusarvo (boolean) | epätosi: `false`, `''`, `""`, `NaN`, `0`, `undefined` tosi: kaikki muut arvot |
 | Merkkijono (string) | `let merkkijono = 'hippopotamus'` |
 
+
 > :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
 
+
 >  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä tai aksenttimerkkiä 
+
+## Rakenteelliset tietotyypit 
