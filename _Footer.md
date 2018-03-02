@@ -1,1 +1,1 @@
-:bulb: vinkki :warning: varoitus :link: tärkeä linkki :movie_camera: asiaan liittyvä video
+:bulb: vinkki :warning: varoitus 
