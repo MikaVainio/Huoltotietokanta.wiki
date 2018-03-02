@@ -14,6 +14,11 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (skala
 > :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
 
 
->  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä tai aksenttimerkkiä 
+>  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai aksenttimerkkiä 
 
 ## Rakenteelliset tietotyypit 
+Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed datatypes). Tärkeimmät löytyvät seuraavasta taulukosta:
+
+| Tietotyyppi | Esimerkki muodostamisesta |
+|---|---|
+| Vektori (array) | `const vektori = ['Mikko', 'Matti', 'Harttu']` |
