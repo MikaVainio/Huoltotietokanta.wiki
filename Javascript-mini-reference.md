@@ -1,3 +1,11 @@
+# Oikea kirjoitusasu
+Javascript on kielenä erittäin joustava, ja sitä voi kirjoittaa lähes miten tahansa. Koodi on luettavampaa ja virheitä syntyy vähemmän, kun noudatat seuraavia sääntöjä:
+* Vakiot merkitään varatulla sanalla `const`.
+* Muuttujat merkitään varatulla sanalla `let`.
+* Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa `userName`.
+* Luokkien nimet kirjoitetaan isolla alkukirjaimella ja merkitään varatulla sanalla `class`
+* Lauseet päätetään puolipisteeseen `;`, koodilohkon loppumerkin `}` perään ei kirjoiteta puolipistettä.
+
 # Javascipt tietotyypit
 Javascript on heikosti tyypitetty (loosely typed) ohjelmointikieli. Muuttujien tietotyyppejä ei määritellä muuttujaa luotaessa, vaan tietotyyppi määräytyy sijoituslauseessa. Tämä on tyypillistä skriptikielille, jotka käyttävät tulkkia (interpretter). Kääntäjiä (compiler)käyttävät ohjelmointikielet sen sijaan ovat vahvasti tyypitettyjä (strictly typed) kieliä. Niissä tietotyyppi määritellään muuttujaa luotaessa, koska kääntäjän on konekielistä koodia luodessaan tiedettävä kuinka paljon muistia muuttujalle on varattava.
 ## Yksinkertaiset tietotyypit
