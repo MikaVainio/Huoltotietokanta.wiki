@@ -2,7 +2,7 @@
 Javascript on kielenä erittäin joustava, ja sitä voi kirjoittaa lähes miten tahansa. Koodi on luettavampaa ja virheitä syntyy vähemmän, kun noudatat seuraavia sääntöjä:
 * Vakiot merkitään varatulla sanalla `const`.
 * Muuttujat merkitään varatulla sanalla `let`.
-* Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa, esimerkiksi  `userName`.
+* Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa, esimerkiksi  `userName` (Camel Case).
 * Luokkien nimet kirjoitetaan isolla alkukirjaimella ja merkitään varatulla sanalla `class`, esimerkiksi `class User`
 * Lauseet päätetään puolipisteeseen `;`, koodilohkon loppumerkin `}` perään ei kirjoiteta puolipistettä.
 
@@ -60,3 +60,24 @@ const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehdä jottaan'
 manu.say();
 ```
 > Huomaa kirjoitusasu: Luokan nimi kirjoitetaan isolla alkukirjaimella. Luokan nimi on samalla olion tietotyyppi.
+
+## Muutujien näkyvyys
+Monissa ohjelmointikielissä käytetään varattuja sanoja, kuten `public` tai `private` säätelemään muuttujien käytettävyyttä ohjelman eri osissa. Javascript-ohjelmassa muuttujan sijainti ratkaisee näkyvyyden:
+1. Jos muuttuja on määritelty koodilohkon sisällä, se on paikallinen ja sen arvoa voi muuttaa ainoastaa lokon sisällä.
+2. Jos muuttujaa ei ole määritelty koodilohkon sisällä, se on globaali ja sen arvoa voi muuttaa koko ohjelmassa.
+```javascript
+// Globaali näkyvyys
+const fullName = 'Jakke Jäynä';
+let company = 'Raseko';
+// Ohjelmalohko
+{
+  //Paikallisia muuttujia
+  const givenName = 'Herkko';
+  const surName = 'Hyväusko';
+  const fullName = givenName + ' ' + surName ; // Lohkon sisällä Herkko Hyväusko, ulkopuolella Jakke Jäynä
+  let division = 'ICT';
+  // Globaali muuttuja määritelty lohkon sisällä
+  age = 55; // Globaali, koska ei sisällä const- tai let-määrettä
+}
+```
+> :warning: Vanha muuttujan määrittelyssä käytetty varattusana `var` ei toimi kuten `const` ja `let`, vaan sitä käytettäessä muutuja on aina globaali. Samoin käy,  jos muuttujan nimeä ennen ei ole mitään määrettä.  
