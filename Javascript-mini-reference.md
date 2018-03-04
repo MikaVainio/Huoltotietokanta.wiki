@@ -80,4 +80,4 @@ let company = 'Raseko';
   age = 55; // Globaali, koska ei sisällä const- tai let-määrettä
 }
 ```
-> :warning: Vanha muuttujan määrittelyssä käytetty varattusana `var` ei toimi kuten `const` ja `let`, vaan sitä käytettäessä muutuja on aina globaali. Samoin käy,  jos muuttujan nimeä ennen ei ole mitään määrettä.  
+> :warning: Vanha muuttujan määrittelyssä käytetty varattu sana `var` ei toimi kuten `const` ja `let`, vaan sitä käytettäessä muutuja on aina globaali. Samoin käy,  jos muuttujan nimeä ennen ei ole mitään määrettä.  
