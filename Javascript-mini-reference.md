@@ -81,3 +81,13 @@ let company = 'Raseko';
 }
 ```
 > :warning: Vanha muuttujan määrittelyssä käytetty varattu sana `var` ei toimi kuten `const` ja `let`, vaan sitä käytettäessä muutuja on aina globaali. Samoin käy,  jos muuttujan nimeä ennen ei ole mitään määrettä.  
+
+# Operattorit
+Javascript käyttää peruslaskutoimituksissa, merkkijonojen käsittelyssä ja arvojen vertailussa pääasiassa samoja operaattoreita kuin muutkin nykyaikaiset ohjelmointikielet. Sijoitusoperaattorina on aina `=`.
+## Laskuoperaattorit
+Tärkeimmät laskuoperaattorit ilmenevät seuraavasta taulukosta:
+
+| Operaatio | Operaattori | Esimerkki |
+|---|---|---|
+Yhteenlasku | `+` | `let points = 3 + 5` |
+Vähennyslasku | `-` | let points = 8 - 3 |
