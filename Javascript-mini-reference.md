@@ -90,4 +90,4 @@ Tärkeimmät laskuoperaattorit ilmenevät seuraavasta taulukosta:
 | Operaatio | Operaattori | Esimerkki |
 |---|---|---|
 Yhteenlasku | `+` | `let points = 3 + 5` |
-Vähennyslasku | `-` | let points = 8 - 3 |
+Vähennyslasku | `-` | `let points = 8 - 3` |
