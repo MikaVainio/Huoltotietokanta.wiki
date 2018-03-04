@@ -46,8 +46,9 @@ say() {
 }
 
 // Luodaan olio (instanssi)
-const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehdä jottain')
+const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehdä jottaan');
 
 // Käytetään say-metodia
 manu.say();
 ```
+> Huomaa kirjoitusasu: Luokan nimi kirjoitetaan isolla alkukirjaimella. Luokan nimi on samalla olion tietotyyppi.
