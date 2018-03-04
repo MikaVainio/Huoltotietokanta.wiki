@@ -21,4 +21,8 @@ Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed data
 
 | Tietotyyppi | Esimerkki muodostamisesta |
 |---|---|
-| Vektori (array) | `const vektori = ['Mikko', 'Matti', 'Harttu']` |
+| Vektori (array) | `const vektori = ['Mikko','Matti','Harttu']` |
+| Taulukko (table) | `const taulukko = [['Mikko',25,78],['Matti',31,92]]` |
+| Joukko (set) | `const joukko = new Set()` arvojen lisäys `joukko.add('Mikko').add('Matti')`
+| Avain-arvo-pari (map) | `const sanakirja = new Map()` parien lisäys `sanakirja.set('big','iso').set('tiny','pieni')`|
+| olio (first class object) | `{id:`
