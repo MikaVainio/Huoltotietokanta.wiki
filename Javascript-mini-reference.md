@@ -2,8 +2,8 @@
 Javascript on kielenä erittäin joustava, ja sitä voi kirjoittaa lähes miten tahansa. Koodi on luettavampaa ja virheitä syntyy vähemmän, kun noudatat seuraavia sääntöjä:
 * Vakiot merkitään varatulla sanalla `const`.
 * Muuttujat merkitään varatulla sanalla `let`.
-* Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa `userName`.
-* Luokkien nimet kirjoitetaan isolla alkukirjaimella ja merkitään varatulla sanalla `class`
+* Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa, esimerkiksi  `userName`.
+* Luokkien nimet kirjoitetaan isolla alkukirjaimella ja merkitään varatulla sanalla `class`, esimerkiksi `class User`
 * Lauseet päätetään puolipisteeseen `;`, koodilohkon loppumerkin `}` perään ei kirjoiteta puolipistettä.
 
 # Javascipt tietotyypit
