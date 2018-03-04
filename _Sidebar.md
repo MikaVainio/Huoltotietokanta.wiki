@@ -1,1 +1,1 @@
-[Videoita ](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/VikiSnippets/youtubelinks.md#javascript--ja-node-videoita)🎬 
+🎬 [Videoita ](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/VikiSnippets/youtubelinks.md#javascript--ja-node-videoita) 
