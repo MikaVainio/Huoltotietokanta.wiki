@@ -7,7 +7,7 @@ HTTP-pyyntöjen lähettämiseen ja niihin saatujen vastausten lukemiseen voidaan
 # Pienen sovelluksen vaatimat alkutoimet
 Ensin asennetaan Node.js kehittäjäyhteisön [lataussivulta](https://nodejs.org/en/). Asennuksen jälkeen otetaan käyttöön muut tarvittavat kirjastot NPM-pakettiehallinnan avulla. Node.js lisää NPM-pakettienhallinnan tietokoneeseen.
 
-> 💡 Huoltotietokannan harjoituksissa tarvittavat kirjastot ladataan suorittamalla komento `npm install` harjoituksen paikallisen kopion hakemistossa. Jos olet kopioinut harjoitukset esim. hakemistoon `C:\Users\Paavo\Documents\Huoltotietokanta`, suorita komento tässä hakemistossa. 
+> :bulb: Huoltotietokannan harjoituksissa tarvittavat kirjastot ladataan suorittamalla komento `npm install` harjoituksen paikallisen kopion hakemistossa. Jos olet kopioinut harjoitukset esim. hakemistoon `C:\Users\Paavo\Documents\Huoltotietokanta`, suorita komento tässä hakemistossa. 
 
 Seuraavaksi luodaan hakemisto sovellusta varten. Se kannattaa tehdä suoraan kehitysympäristössä, kuten Visual Studiossa tai Atom-editorissa. Hakemistoon luodaan sovellusta varten javascript-tiedosto, esim. `server.js`.
 
@@ -41,7 +41,7 @@ Komennon suorittamisen jälkeen projektin hakemistoon syntyvä riippuvuustiedost
   "homepage": "https://github.com/MikaVainio/Huoltotietokanta#readme"
 }
 ```
-> 💡 Kun `package.json`-tiedostoa muokataan tai luodaan `node_modules`-hakemisto sovelluksen kirjastoille, luodaan samalla tiedosto `package-lock.json`. Siinä on tarkemmin kuvattu kirjastojen väliset riippuvuussuhteet (node_modules-hakemiston rakenne).
+> :bulb: Kun `package.json`-tiedostoa muokataan tai luodaan `node_modules`-hakemisto sovelluksen kirjastoille, luodaan samalla tiedosto `package-lock.json`. Siinä on tarkemmin kuvattu kirjastojen väliset riippuvuussuhteet (node_modules-hakemiston rakenne).
 
 Sovelluskehityksen aikana palvelinkoodiin tehdyt muutokset näkyvät välittömästi asiakassovelluksissa käyttämällä `nodemon` sovellusta. Se asennetaan seuraavasti: `npm install nodemon --save-dev`. Parametri `--save` lisää nodemon-sovelluksen riippuvuuksiin. `-dev`-parametrilla riippuvuus merkitään sovelluskehityksen aikana tarvittavaksi kirjastoksi. Komennon dokumentaatio löytyy [täältä](https://docs.npmjs.com/cli/install).
 
