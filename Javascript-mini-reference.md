@@ -28,3 +28,6 @@ Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed data
 | olio (object) | `const ukk = {id: 1, givenName: 'Urho', surName: 'Kekkonen', say() {return 'te onnettomat tunarit';}}` |
 
 >  :bulb: Set-tietorakenne on kätevä, kun tarvitaan ainutkertaisia arvoja. Joukkoon ei voi tallentaa kahta kertaa samaa arvoa.
+
+### Luokka
+Toisin kuin monissa muissa oliokielissä, javascript-koodissa voidaan luoda objekteja ilman luokkia ja olionmuodostinta. ES6-spesifikaatiossa määriteltiin selkeä ja yksinkertainen tapa määritellä malline (luokka) olioiden muodostamiseen.
