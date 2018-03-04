@@ -14,7 +14,7 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (skala
 > :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
 
 
->  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai aksenttimerkkiä 
+>  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai back tick -aksenttimerkkiä 
 
 ## Rakenteelliset tietotyypit 
 Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed datatypes). Tärkeimmät löytyvät seuraavasta taulukosta:
@@ -25,4 +25,6 @@ Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed data
 | Taulukko (table) | `const taulukko = [['Mikko',25,78],['Matti',31,92]]` |
 | Joukko (set) | `const joukko = new Set()` arvojen lisäys `joukko.add('Mikko').add('Matti')`
 | Avain-arvo-pari (map) | `const sanakirja = new Map()` parien lisäys `sanakirja.set('big','iso').set('tiny','pieni')`|
-| olio (first class object) | `{id:`
+| olio (object) | `const ukk = {id: 1, givenName: 'Urho', surName: 'Kekkonen', say() {return 'te onnettomat tunarit';}}` |
+
+>  :bulb: Set-tietorakenne on kätevä, kun tarvitaan ainutkertaisia arvoja. Joukkoon ei voi tallentaa kahta kertaa samaa arvoa.
