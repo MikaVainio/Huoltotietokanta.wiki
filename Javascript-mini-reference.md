@@ -19,7 +19,7 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (simpl
 | Merkkijono (string) | `let merkkijono = 'hippopotamus';` |
 
 
-> :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
+> :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vahvaa vertailuoperaattoria `5 === '5'`.
 
 
 >  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai back tick -aksenttimerkkiä. 
@@ -105,7 +105,7 @@ Vähennys | `++` | `for (i = 10; i > 0; i--) // Laskurin vähennys`
 ## Merkkijono-operaattorit
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
-Katenointi | `+` | `let quote = 'Hirmuista!' + ', sanoi Paasikivi.';` |
+Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName;` // givenName on Paasikivi |
 
 ## Vertailuoperaattorit
 | Operaatio | Operaattori | Esimerkki |
