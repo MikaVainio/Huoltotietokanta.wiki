@@ -13,10 +13,10 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (simpl
 
 | Tietotyyppi |Muuttujan määrittely ja sijoituslause |
 |-------------|------------------------------------- |
-| Kokonaisluku (integer) | `let kokonaisluku = 10` |
-| Liukuluku (float, decimal)| `let liukuluku = 3.1415` |
+| Kokonaisluku (integer) | `let kokonaisluku = 10;` |
+| Liukuluku (float, decimal)| `let liukuluku = 3.1415;` |
 | Totuusarvo (boolean) | epätosi: `false`, `''`, `""`, `NaN`, `0`, `undefined` tosi: kaikki muut arvot |
-| Merkkijono (string) | `let merkkijono = 'hippopotamus'` |
+| Merkkijono (string) | `let merkkijono = 'hippopotamus';` |
 
 
 > :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
@@ -29,10 +29,10 @@ Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed data
 
 | Tietotyyppi | Esimerkki muodostamisesta |
 |---|---|
-| Vektori (array) | `const vektori = ['Mikko','Matti','Harttu']` |
-| Taulukko (table) | `const taulukko = [['Mikko',25,78],['Matti',31,92]]` |
-| Joukko (set) | `const joukko = new Set()` arvojen lisäys `joukko.add('Mikko').add('Matti')`
-| Avain-arvo-pari (map) | `const sanakirja = new Map()` parien lisäys `sanakirja.set('big','iso').set('tiny','pieni')`|
+| Vektori (array) | `const vektori = ['Mikko','Matti','Harttu'];` |
+| Taulukko (table) | `const taulukko = [['Mikko',25,78],['Matti',31,92]];` |
+| Joukko (set) | `const joukko = new Set()` arvojen lisäys `joukko.add('Mikko').add('Matti');`
+| Avain-arvo-pari (map) | `const sanakirja = new Map()` parien lisäys `sanakirja.set('big','iso').set('tiny','pieni');`|
 | olio (object) | `const ukk = {id: 1, givenName: 'Urho', surName: 'Kekkonen', say() {return 'te onnettomat tunarit';}}` |
 
 >  :bulb:  Javascript-vektoreiden alkiot voiva olla eri tietotyyppiä. Vektorin alkiona voi myös olla vektori, jolloin syntyy moniulotteinen vektori (taulukko). Alkioihin voi viitata indeksillä. Niiden numerointi alkaa 0:sta. Set-tietorakenne on kätevä, kun tarvitaan ainutkertaisia arvoja. Joukkoon tallentuu siihen lisätty arvo vain kerran.
@@ -84,7 +84,7 @@ let company = 'Raseko';
 ```
 > :warning: Vanha muuttujan määrittelyssä käytetty varattu sana `var` ei toimi kuten `const` ja `let`, vaan sitä käytettäessä muutuja on aina globaali. Samoin käy,  jos muuttujan nimeä ennen ei ole mitään määrettä.  
 
-# Operattorit
+# Operaattorit
 Javascript käyttää peruslaskutoimituksissa, merkkijonojen käsittelyssä ja arvojen vertailussa pääasiassa samoja operaattoreita kuin muutkin nykyaikaiset ohjelmointikielet. Sijoitusoperaattorina on aina `=`.
 ## Laskuoperaattorit
 Tärkeimmät laskuoperaattorit ilmenevät seuraavasta taulukosta:
@@ -97,5 +97,18 @@ Kertolasku | `*` | `let points = 3 * 5; // 15`
 Potenssiin korotus | `**` | `let points = 10 ** 3; // 1000`
 Jakolasku | `/` | `let points = 15 / 4; // 3.75`
 Jakojäännös | `%` | `let reminder = 15 % 4; // 3`
+Lisäys | `++` | `for (i = 0; i < 10; i++) // Laskurin kasvatus` 
+Vähennys | `++` | `for (i = 10; i > 0; i--) // Laskurin vähennys` 
 
 > :warning: Potenssiinkorotus `**` on uusi operattori, joka määriteltiin ES2017-spesifikaatiossa. Se ei toimi kaikissa ympäristöissä. Esim. W3Schoolsin testaa itse -sivuilla operaattori ei vielä toimi.
+
+## Merkkijono-operaattorit
+| Operaatio | Operaattori | Esimerkki |
+|---|:---:|---|
+Katenointi | `+` | `let quote = 'Hirmuista!' + ', sanoi Paasikivi.';` |
+
+## Vertailuoperaattorit
+| Operaatio | Operaattori | Esimerkki |
+|---|:---:|---|
+Yhtäsuuruus (heikko) | `==` | `if (age == '50') // age on numero: Tosi` 
+Yhtäsuuruus (vahva) | `===` | `if (age === '50') // age on numero: Epäosi` 
