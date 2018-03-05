@@ -110,7 +110,7 @@ Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Paasikivi` |
 ## Vertailuoperaattorit
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
-Yhtäsuuruus (heikko) | `==` | `if (age == '50') // age on numero: Tosi` 
-Yhtäsuuruus (vahva) | `===` | `if (age === '50') // age on numero: Epäosi` 
+Yhtäsuuruus (heikko) | `==` | `if (age == '50') // age on numero 50: Tosi` 
+Yhtäsuuruus (vahva) | `===` | `if (age === '50') // age on numero 50: Epätosi` 
 Suurempi | `>` | `if (age > 10)`
 Pienempi | `<` | `if (age < 3)`
