@@ -112,5 +112,9 @@ Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Paasikivi` |
 |---|:---:|---|
 Yhtäsuuruus (heikko) | `==` | `if (age == '50') // age on numero 50: Tosi` 
 Yhtäsuuruus (vahva) | `===` | `if (age === '50') // age on numero 50: Epätosi` 
-Suurempi | `>` | `if (age > 10)`
-Pienempi | `<` | `if (age < 3)`
+Erisuuruus (heikko) | `!=` | `if (age != '50') // age on numero 50: Epätosi` 
+Erisuuruus (vahva) | `!==` | `if (age !== '50') // age on numero 50: Tosi`
+Suurempi | `>` | `if (age > 10) // Yli 10`
+Suurempi tai yhtäsuuri | `>=` | `if (age >= 18) // 18 tai yli 18`
+Pienempi | `<` | `if (age < 3) // alle 3`
+Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
