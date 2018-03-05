@@ -54,7 +54,7 @@ say() {
 }
 
 // Luodaan olio (instanssi)
-const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehdä jottaan');
+const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehrä jottaan');
 
 // Käytetään say-metodia
 manu.say();
@@ -105,7 +105,7 @@ Vähennys | `++` | `for (i = 10; i > 0; i--) // Laskurin vähennys`
 ## Merkkijono-operaattorit
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
-Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName;` // givenName on Paasikivi |
+Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Paasikivi` |
 
 ## Vertailuoperaattorit
 | Operaatio | Operaattori | Esimerkki |
