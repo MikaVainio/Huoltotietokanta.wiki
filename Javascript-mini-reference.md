@@ -22,7 +22,7 @@ Seuraavassa taulukossa on kuvattu tärkeimmät yksinkertaiset tietotyypit (simpl
 > :warning: Heikko tyypitys voi aiheuttaa yllätyksiä. Vertailuoperaatio `5 == '5'` on tosi, vaikka tietotyypit eivät olekaan samat. Jos halutaan tarkistaa myös tietotyyppien yhtäläisyys, on käytettävä vertailuoperaattoria `5 === '5'`.
 
 
->  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai back tick -aksenttimerkkiä 
+>  :bulb: Merkkijonon ympärillä voidaan myös käyttää lainausmerkkejä `"` tai back tick -aksenttimerkkiä. 
 
 ## Rakenteelliset tietotyypit 
 Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed datatypes). Tärkeimmät löytyvät seuraavasta taulukosta:
@@ -35,7 +35,7 @@ Javascript tarjoaa laajan joukon rakenteellisia tietotyyppejä (constructed data
 | Avain-arvo-pari (map) | `const sanakirja = new Map()` parien lisäys `sanakirja.set('big','iso').set('tiny','pieni')`|
 | olio (object) | `const ukk = {id: 1, givenName: 'Urho', surName: 'Kekkonen', say() {return 'te onnettomat tunarit';}}` |
 
->  :bulb: Javascript-vektoreiden alkiot voiva olla eri tietotyyppiä. Vektorin alkiona voi myös olla vektori, jolloin syntyy moniulotteinen vektori (taulukko). Alkioihin voi viitata indeksillä. Niiden numerointi alkaa 0:sta. Set-tietorakenne on kätevä, kun tarvitaan ainutkertaisia arvoja. Joukkoon tallentuu siihen lisätty arvo vain kerran.
+>  :bulb:  Javascript-vektoreiden alkiot voiva olla eri tietotyyppiä. Vektorin alkiona voi myös olla vektori, jolloin syntyy moniulotteinen vektori (taulukko). Alkioihin voi viitata indeksillä. Niiden numerointi alkaa 0:sta. Set-tietorakenne on kätevä, kun tarvitaan ainutkertaisia arvoja. Joukkoon tallentuu siihen lisätty arvo vain kerran.
 
 ### Luokka
 Toisin kuin monissa muissa oliokielissä, javascript-koodissa voidaan luoda objekteja ilman luokkia ja olionmuodostinta. ES6-spesifikaatiossa määriteltiin selkeä ja yksinkertainen tapa määritellä malline (luokka) olioiden muodostamiseen.
@@ -59,7 +59,9 @@ const manu = new Presidentti('Mauno','Koivisto','Tarttis varmaan tehdä jottaan'
 // Käytetään say-metodia
 manu.say();
 ```
-> Huomaa kirjoitusasu: Luokan nimi kirjoitetaan isolla alkukirjaimella. Luokan nimi on samalla olion tietotyyppi.
+Huomaa kirjoitusasu: Luokan nimi kirjoitetaan isolla alkukirjaimella. Luokan nimi on samalla olion tietotyyppi.
+
+> :bulb: Yksinkertaisissakin tietotyypeissä on oliomaisia piirteitä: ominaisuuksia ja metodeja. Ne ovat käytettävissä ns. Wrapper Object -toimintojen avulla. Esim. merkkijonoilla on pituusominaisuus `muutujanNimi.length` ja metodi, jolla merkkijonon kirjaimet voidaan muuttaa pieniksi `muuttujanNimi.toLowerCase()`. Lisätietoja saat W3Schools [Javascript reference](https://www.w3schools.com/jsref/default.asp)-sivuilta
 
 ## Muutujien näkyvyys
 Monissa ohjelmointikielissä käytetään varattuja sanoja, kuten `public` tai `private` säätelemään muuttujien käytettävyyttä ohjelman eri osissa. Javascript-ohjelmassa muuttujan sijainti ratkaisee näkyvyyden:
@@ -88,6 +90,12 @@ Javascript käyttää peruslaskutoimituksissa, merkkijonojen käsittelyssä ja a
 Tärkeimmät laskuoperaattorit ilmenevät seuraavasta taulukosta:
 
 | Operaatio | Operaattori | Esimerkki |
-|---|---|---|
-Yhteenlasku | `+` | `let points = 3 + 5` |
-Vähennyslasku | `-` | `let points = 8 - 3` |
+|---|:---:|---|
+Yhteenlasku | `+` | `let points = 3 + 5; // 8` |
+Vähennyslasku | `-` | `let points = 8 - 3; // 5` |
+Kertolasku | `*` | `let points = 3 * 5; // 15`
+Potenssiin korotus | `**` | `let points = 10 ** 3; // 1000`
+Jakolasku | `/` | `let points = 15 / 4; // 3.75`
+Jakojäännös | `%` | `let reminder = 15 % 4; // 3`
+
+> :warning: Potenssiinkorotus `**` on uusi operattori, joka määriteltiin ES2017-spesifikaatiossa. Se ei toimi kaikissa ympäristöissä. Esim. W3Schoolsin testaa itse -sivuilla operaattori ei vielä toimi.
