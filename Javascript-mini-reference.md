@@ -112,3 +112,5 @@ Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Paasikivi` |
 |---|:---:|---|
 Yhtäsuuruus (heikko) | `==` | `if (age == '50') // age on numero: Tosi` 
 Yhtäsuuruus (vahva) | `===` | `if (age === '50') // age on numero: Epäosi` 
+Suurempi | `>` | `if (age > 10)`
+Pienempi | `<` | `if (age < 3)`
