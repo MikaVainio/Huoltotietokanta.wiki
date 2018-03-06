@@ -128,3 +128,16 @@ Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
 Ja (And) | `&&` | `if (age >= 18 && gender === 'mies') // täysi-ikäinen mies`
 Tai (Or) | `\|\|` | `if (age < 18 \|\| age > 65) // ei asevelvollisuutta`
 Ei (Not) | `!` | `if (!(age < 18 \|\| age > 65)) // palvelusikäinen`
+
+## Bittioperaattorit
+Loogisia operaatioita voidaan myös tehtä biteittäin. Seuraavassa koodikatkelmassa on esimerkit bittioperaatioista:
+
+```javascript
+let andResult = 6 & 3; // 0110 AND 0011 on 0010
+let orResult = 6 | 3; // 0110 OR 0011 on 0111
+let xorResult = 6 ^ 3; // 0110 OR 0011 on 0101
+let notResult = ~6; // NOT 0110 on 1001
+let leftShiftResult = 6 << 1; // 0110 bittejä siirretään 1 pykälä vasemmalle: 1100
+let rightShiftResult = 6 >> 1; // 0110 bittejä siirretään 1 pykälä oikealle: 0011
+```
+
