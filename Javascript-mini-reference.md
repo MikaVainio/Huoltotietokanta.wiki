@@ -197,3 +197,4 @@ for (alkio in vektori) {
 console.log(vektori[alkio]); // tulostetaan alkio konsoliin
 }
 ```
+> :bulb: Vektroreiden kanssa voidaan käyttää myös `.foreach()`-metodia. [Esimerkki](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
