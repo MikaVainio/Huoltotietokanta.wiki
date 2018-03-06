@@ -199,6 +199,12 @@ console.log(vektori[alkio]); // tulostetaan alkio konsoliin
 ```
 > :bulb: Jos silmukkarakenteesta halutaan poistua jonkin toisen ehdon täyttyessä, silmukkaan voi sijoittaa `break`-komennon. Esimerkiksi `if (vektori[alkio] == 'Jakke') { break; }`
 
-> :warning: Vektoreiden kanssa voidaan käyttää myös `.foreach()`-metodia. [Esimerkki](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) kertoo miten metodia voi hyödyntää. Sen kanssa käytetään callbac-funktiota, eikä siinä ole mahdollisuutta poistua silmukasta, kuten tavallisissa toistorakenteissa. Perinteinen toistorakenne on yleensä parempi vaihtoehto.
+> :warning: Vektoreiden kanssa voidaan käyttää myös `.foreach()`-metodia. [Esimerkki](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) kertoo miten metodia voi hyödyntää. Sen kanssa käytetään callback-funktiota, eikä siinä ole mahdollisuutta poistua silmukasta, kuten tavallisissa toistorakenteissa. Perinteinen toistorakenne on yleensä parempi vaihtoehto.
 
 ## Valintarakenteet
+Seuraavassa koodikatkelmassa on kuvattu valintarakenteet:
+```javascript
+if (userName == 'Jakke Jäynä') {
+
+}
+```
