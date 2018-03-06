@@ -172,10 +172,28 @@ Seuraavassa koodikatkelmassa on esitetty tärkeimmät toistorakenteet:
 ```javascript
 // FOR-silmukka
 for (i = 0; i < 10; i++) {
-// tehdään jotakin 10 kertaa
+// Tehdään jotakin 10 kertaa
 }
-// alkuehtoinen WHILE-silmukka
+// Alkuehtoinen WHILE-silmukka
 while (count < 10) {
-// tehdään jotain, kunnes ehto täyttyy
+/* Tehdään jotain, kunnes ehto täyttyy.
+ Jos ehto on täyttynyt ennen silmukan alkua, ei tehdä mitään. */
+}
+// Loppuehtoinen DO-WHILE-silmukka
+do {
+/* Tehdään jotain, kunnes ehto täyttyy.
+Jos ehto on täyttynyt ennen silmukan alkua, tehdään kerran. */
+}
+while (count < 10);
+//FOR-IN-silmukka (ojektin ominaisuuksien tai vektorin alkioiden läpikäyntiin)
+// Olion ominaisuuksien selvittäminen
+let ominaisuus = '';
+for (ominaisuus in objekti) {
+console.log(objekti[ominaisuus]); // tulostetaan ominaisuus konsoliin
+}
+// Vektorin alkioiden selvittäminen
+let alkio = ''
+for (alkio in vektori) {
+console.log(vektori[alkio]); // tulostetaan alkio konsoliin
 }
 ```
