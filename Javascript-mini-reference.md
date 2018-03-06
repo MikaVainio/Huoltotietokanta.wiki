@@ -135,9 +135,30 @@ Loogisia operaatioita voidaan myös tehtä biteittäin. Seuraavassa koodikatkelm
 ```javascript
 let andResult = 6 & 3; // 0110 AND 0011 on 0010
 let orResult = 6 | 3; // 0110 OR 0011 on 0111
-let xorResult = 6 ^ 3; // 0110 OR 0011 on 0101
+let xorResult = 6 ^ 3; // 0110 XOR 0011 on 0101
 let notResult = ~6; // NOT 0110 on 1001
 let leftShiftResult = 6 << 1; // 0110 bittejä siirretään 1 pykälä vasemmalle: 1100
 let rightShiftResult = 6 >> 1; // 0110 bittejä siirretään 1 pykälä oikealle: 0011
 ```
-> :warning: Edellisessä esimerkissä käytettiin vain 4 bittiä. Todellisuudessa javascript käyttää 32 bittisiä etumerkillisiä kokonaislukuja bittioperaatioissa. NOT-operaation vastaukseksi tulee tästä syystä negatiivinen luku: `~6` arvo on 
+> :warning: Edellisessä esimerkissä käytettiin selvyyden vuoksi vain 4:ä bittiä. Todellisuudessa javascript käyttää 32 bittisiä etumerkillisiä kokonaislukuja bittioperaatioissa. NOT-operaation vastaukseksi tulee tästä syystä negatiivinen luku: `~6` arvo on -7. Etumerkillisissä luvuissa eniten merkitsevä bitti on etumerkki. [Lisätietoja](https://en.wikipedia.org/wiki/Signed_number_representations)
+
+## Lyhennysmerkinnät
+Javascriptissä voi käyttää lyhennysmerkintöjä, jotka ovat itse asiassa operaattoreita. Tärkeimmät merkinnä löytyvät seuraavasta koodikatkelmasta:
+
+```javascript
+let sum = 0;
+let arvo = 10;
+// Arvon lisääminen muuttujaan ilman lyhennysmerkintää
+sum = sum + value;
+// Arvon lisääminen muuttujaan lyhennysmerkintää käytten
+sum += value;
+// Arvon vähentäminen lyhennysmerkinnällä
+sum -= value;
+// Kertolasku lyhennysmerkinnällä
+sum *= value;
+// Jakolasku lyhennysmerkinnällä
+sum /= value;
+// Jakojäännös lyhennysmerkinnällä
+sum %= value;
+
+```
