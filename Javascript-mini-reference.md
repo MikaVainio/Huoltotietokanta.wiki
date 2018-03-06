@@ -123,3 +123,6 @@ Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
 > :warning: Varo sekaannusta nuolifunktioon `=>`. Se ei ole vertailuoperaattori, vaan lyhennysmerkintä funktiosta. Ks. [Callback funktio ](https://github.com/MikaVainio/Huoltotietokanta/wiki#vanha-ja-uusi-tapa-kirjoittaa-koodia). 
 
 ## Loogiset operaattorit
+| Operaatio | Operaattori | Esimerkki |
+|---|:---:|---|
+Ja (And) | `&&` | `if (age >= 18 && gender === 'mies') // 18 ja mies`
