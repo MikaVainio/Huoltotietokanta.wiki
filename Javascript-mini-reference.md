@@ -147,7 +147,7 @@ Javascriptissä voi käyttää lyhennysmerkintöjä, jotka ovat itse asiassa ope
 
 ```javascript
 let sum = 0;
-let arvo = 10;
+let value = 10;
 // Arvon lisääminen muuttujaan ilman lyhennysmerkintää
 sum = sum + value;
 // Arvon lisääminen muuttujaan lyhennysmerkintää käytten
