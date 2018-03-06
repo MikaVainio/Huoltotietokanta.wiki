@@ -126,3 +126,4 @@ Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
 Ja (And) | `&&` | `if (age >= 18 && gender === 'mies') // 18 ja mies`
+Tai (Or) | `\|\|` | `if (age >= 18 && gender === 'mies') // 18 ja mies`
