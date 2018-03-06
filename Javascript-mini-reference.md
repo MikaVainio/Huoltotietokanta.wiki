@@ -125,5 +125,6 @@ Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
 ## Loogiset operaattorit
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
-Ja (And) | `&&` | `if (age >= 18 && gender === 'mies') // 18 ja mies`
-Tai (Or) | `\|\|` | `if (age >= 18 && gender === 'mies') // 18 ja mies`
+Ja (And) | `&&` | `if (age >= 18 && gender === 'mies') // täysi-ikäinen mies`
+Tai (Or) | `\|\|` | `if (age < 18 \|\| age > 65) // ei asevelvollisuutta`
+Ei (Not) | `!` | `if (!(age < 18 \|\| age > 65)) // palvelusikäinen`
