@@ -140,4 +140,4 @@ let notResult = ~6; // NOT 0110 on 1001
 let leftShiftResult = 6 << 1; // 0110 bittejä siirretään 1 pykälä vasemmalle: 1100
 let rightShiftResult = 6 >> 1; // 0110 bittejä siirretään 1 pykälä oikealle: 0011
 ```
-
+> :warning: Edellisessä esimerkissä käytettiin vain 4 bittiä. Todellisuudessa javascript käyttää 32 bittisiä etumerkillisiä kokonaislukuja bittioperaatioissa. NOT-operaation vastaukseksi tulee tästä syystä negatiivinen luku: `~6` arvo on 
