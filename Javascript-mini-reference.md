@@ -163,3 +163,19 @@ sum %= value;
 
 ```
 > :bulb: Lyhennysmerkintää `+=` voi käyttää myös merkkijonoissa, esim. `message += errorCode`.
+
+# Ohjelmarakenteet
+Ohjelmointirakenteiden suhteen javascript ei juuri poikke muista ohjelmointikielistä. Ohjemissa tarvitaan toisto- ja valintarakenteita sovelluksen logiikan luomiseen.
+## Toistorakenteet
+Seuraavassa koodikatkelmassa on esitetty tärkeimmät toistorakenteet:
+
+```javascript
+// FOR-silmukka
+for (i = 0; i < 10; i++) {
+// tehdään jotakin 10 kertaa
+}
+// alkuehtoinen WHILE-silmukka
+while (count < 10) {
+// tehdään jotain, kunnes ehto täyttyy
+}
+```
