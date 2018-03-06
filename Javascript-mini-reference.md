@@ -62,7 +62,7 @@ manu.say();
 ```
 Huomaa kirjoitusasu: Luokan nimi kirjoitetaan isolla alkukirjaimella. Luokan nimi on samalla olion tietotyyppi.
 
-> :bulb: Yksinkertaisissakin tietotyypeissä on oliomaisia piirteitä: ominaisuuksia ja metodeja. Ne ovat käytettävissä ns. Wrapper Object -toimintojen avulla. Esim. merkkijonoilla on pituusominaisuus `muutujanNimi.length` ja metodi, jolla merkkijonon kirjaimet voidaan muuttaa pieniksi `muuttujanNimi.toLowerCase()`. Lisätietoja saat W3Schools [Javascript reference](https://www.w3schools.com/jsref/default.asp)-sivuilta
+> :bulb: Yksinkertaisissakin tietotyypeissä on oliomaisia piirteitä: ominaisuuksia ja metodeja. Ne ovat käytettävissä ns. Wrapper Object -mekanismin avulla. Esim. merkkijonoilla on pituusominaisuus `muutujanNimi.length` ja metodi, jolla merkkijonon kirjaimet voidaan muuttaa pieniksi `muuttujanNimi.toLowerCase()`. Lisätietoja saat W3Schools [Javascript reference](https://www.w3schools.com/jsref/default.asp)-sivuilta
 
 ## Muutujien näkyvyys
 Monissa ohjelmointikielissä käytetään varattuja sanoja, kuten `public` tai `private` säätelemään muuttujien käytettävyyttä ohjelman eri osissa. Javascript-ohjelmassa muuttujan sijainti ratkaisee näkyvyyden:
@@ -162,3 +162,4 @@ sum /= value;
 sum %= value;
 
 ```
+> :bulb: Lyhennysmerkintää `+=` voi käyttää myös merkkijonoissa, esim. `message += errorCode`.
