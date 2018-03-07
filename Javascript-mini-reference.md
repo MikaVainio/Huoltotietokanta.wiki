@@ -99,7 +99,7 @@ Potenssiin korotus | `**` | `let points = 10 ** 3; // 1000`
 Jakolasku | `/` | `let points = 15 / 4; // 3.75`
 Jakojäännös | `%` | `let reminder = 15 % 4; // 3`
 Lisäys | `++` | `for (i = 0; i < 10; i++) // Laskurin kasvatus` 
-Vähennys | `++` | `for (i = 10; i > 0; i--) // Laskurin vähennys` 
+Vähennys | `--` | `for (i = 10; i > 0; i--) // Laskurin vähennys` 
 
 > :warning: Potenssiinkorotus `**` on uusi operattori, joka määriteltiin ES2017-spesifikaatiossa. Se ei toimi kaikissa ympäristöissä. Esim. W3Schoolsin testaa itse -sivuilla operaattori ei vielä toimi.
 
