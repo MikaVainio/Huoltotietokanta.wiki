@@ -106,7 +106,7 @@ Vähennys | `++` | `for (i = 10; i > 0; i--) // Laskurin vähennys`
 ## Merkkijono-operaattorit
 | Operaatio | Operaattori | Esimerkki |
 |---|:---:|---|
-Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Paasikivi` |
+Katenointi | `+` | `let quote = 'Hirmuista, sanoi ' + givenName; // Hirmuista, sanoi Paasikivi` |
 
 ## Vertailuoperaattorit
 | Operaatio | Operaattori | Esimerkki |
