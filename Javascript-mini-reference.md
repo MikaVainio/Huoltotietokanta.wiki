@@ -245,3 +245,14 @@ switch(userName) {
 } 
 
 ```
+# Funktiot
+
+Javascript on ensisijaisesti funktionaalinen ohjelmointikieli, vaikka siinä onkin myös oliokielen ominaisuudet.
+Funktion perusrakenne ja käyttö ilmenee seuraavasta esimerkistä:
+```javascript
+// Funktion määrittely
+function bodyMassIndex(weight, height) {
+    return weight / (height * height);
+}
+let bmi = bodyMassIndex(70, 1.7);
+```
