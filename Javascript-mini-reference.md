@@ -254,5 +254,7 @@ Funktion perusrakenne ja käyttö ilmenee seuraavasta esimerkistä:
 function bodyMassIndex(weight, height) {
     return weight / (height * height);
 }
+
+// Funktion käyttäminen
 let bmi = bodyMassIndex(70, 1.7);
 ```
