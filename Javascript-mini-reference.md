@@ -180,6 +180,7 @@ while (count < 10) {
 /* Tehdään jotain, kunnes ehto täyttyy.
  Jos ehto on täyttynyt ennen silmukan alkua, ei tehdä mitään. */
 }
+
 // Loppuehtoinen DO-WHILE-silmukka
 do {
 /* Tehdään jotain, kunnes ehto täyttyy.
