@@ -174,6 +174,7 @@ Seuraavassa koodikatkelmassa on esitetty tärkeimmät toistorakenteet:
 for (i = 0; i < 10; i++) {
 // Tehdään jotakin 10 kertaa
 }
+
 // Alkuehtoinen WHILE-silmukka
 while (count < 10) {
 /* Tehdään jotain, kunnes ehto täyttyy.
@@ -185,12 +186,14 @@ do {
 Jos ehto on täyttynyt ennen silmukan alkua, tehdään kerran. */
 }
 while (count < 10);
+
 //FOR-IN-silmukka (ojektin ominaisuuksien tai vektorin alkioiden läpikäyntiin)
 // Olion ominaisuuksien selvittäminen
 let ominaisuus = '';
 for (ominaisuus in objekti) {
 console.log(objekti[ominaisuus]); // tulostetaan ominaisuus konsoliin
 }
+
 // Vektorin alkioiden selvittäminen
 let alkio = ''
 for (alkio in vektori) {
@@ -208,23 +211,26 @@ Seuraavassa koodikatkelmassa on kuvattu valintarakenteet:
 if (userName == 'Jakke Jäynä') {
 // Tethvät asiat, jos ehto on tosi
 }
+
 // IF-rakenne, jossa on kaksi vaihtoehtoa
 if (userName == 'Jakke Jäynä') {
 // Tehtävät asiat, jos ehto on tosi
 } else {
 // Tehtävät asiat, jos ehto on epätosi
 }
+
 // IF-rakenne, jossa on useita vaihtoehtoja
 if (userName == 'Jakke Jäynä') {
 // Tehtävät asiat, jos ehto on tosi
-} else if (departement == 'Tietohallinto) {
+} else if (departement == 'Tietohallinto') {
 // Tehtävät asiat, jos toinen ehto on tosi
 } else {
 // Muissa tapauksissa tehtävät asiat
 }
+
 // SELECT-rakenne useiden eri vaihtoehtojen valintaan
 switch(userName) {
-    case 'Jakke Jäynä:
+    case 'Jakke Jäynä':
         privileges = 'Administrator';
         break;
     case 'Herkko Hyväusko':
@@ -234,7 +240,7 @@ switch(userName) {
         privileges = 'Backup operator';
         break;
     default:
-        privileges = 'Database user';;
+        privileges = 'Database user';
 } 
 
 ```
