@@ -204,7 +204,37 @@ console.log(vektori[alkio]); // tulostetaan alkio konsoliin
 ## Valintarakenteet
 Seuraavassa koodikatkelmassa on kuvattu valintarakenteet:
 ```javascript
+// Yksinkertainen IF-rakenne, yksi vaihtoehto
 if (userName == 'Jakke Jäynä') {
-
+// Tethvät asiat, jos ehto on tosi
 }
+// IF-rakenne, jossa on kaksi vaihtoehtoa
+if (userName == 'Jakke Jäynä') {
+// Tehtävät asiat, jos ehto on tosi
+} else {
+// Tehtävät asiat, jos ehto on epätosi
+}
+// IF-rakenne, jossa on useita vaihtoehtoja
+if (userName == 'Jakke Jäynä') {
+// Tehtävät asiat, jos ehto on tosi
+} else if (departement == 'Tietohallinto) {
+// Tehtävät asiat, jos toinen ehto on tosi
+} else {
+// Muissa tapauksissa tehtävät asiat
+}
+// SELECT-rakenne useiden eri vaihtoehtojen valintaan
+switch(userName) {
+    case 'Jakke Jäynä:
+        privileges = 'Administrator';
+        break;
+    case 'Herkko Hyväusko':
+        privileges = 'Database creator';
+        break;
+    case 'Assi Kalma':
+        privileges = 'Backup operator';
+        break;
+    default:
+        privileges = 'Database user';;
+} 
+
 ```
