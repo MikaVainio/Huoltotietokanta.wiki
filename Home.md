@@ -1,7 +1,7 @@
 # Huoltotietokanta-harjoituksen wiki
 Huoltotietokanta on Node.js-pohjainen web/[REST](https://github.com/MikaVainio/Huoltotietokanta/wiki/Terminologia-ja-k%C3%A4sitteet#rest---representational-state-transfer)-palvelin, jonka avulla voidaan käsitellä PostgreSQL-tietokantaan tallennettuja huoltotietoja ja huolto-ohjeita. Asiakasohjelmistoina toimivat Android-pohjaiset [NFC](https://nfc-forum.org/)-sovellukset ja web-selain.
 
-![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/Huoltoj%C3%A4rjestelm%C3%A4.png)
+![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/VikiSnippets/Huoltoj%C3%A4rjestelm%C3%A4.png)
 
 ## Palvelimen arkkitehtuuri
 Palvelin rakennetaan seuraavien ohjelmistojen ja kirjastojen avulla:
