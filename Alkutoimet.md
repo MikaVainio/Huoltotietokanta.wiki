@@ -1,6 +1,8 @@
 # Kehitysympäristön luominen
 Koodin kirjoittamiseen tarvitaan sopiva editori, esimerkiksi [Atom](https://atom.io/) tai VisualStudio. Lisäksi tarvitaan versionhallintaan, dokumentointiin ja projektinhallintaan soveltuvat työkalut. Harjoituksessa näihin tehtäviin käytetään [Github Desktop](https://desktop.github.com/) -sovellusta.
 
+> :bulb: Jos käytät koodin kirjoittamiseen Atom-editoria, asenna siihen Linter, Linter-jscs ja Linter-jshint Atom-paketit. Nämä auttavat hyvän ja luettavan koodin kirjoittamisessa. Linter huomauttaa koodivirheistä ja hinter ohjaa oikeaan koodinkirjoitustapaan. Esimerkeissä ja harjoituksissa käytetään pääasiassa ES6-spesifikaation mukaista kirjoitustapaa. Jos et halua, että hinter huomauttaa siitä, lisää projektihakemiston juureen tiedosto `.jshintrc`. Kirjoita siihen koodilohko (aaltosulkeet) ja niiden sisälle teksti `"esversion": 6`.
+
 ## HTTP-pyyntöjen testaaminen
 HTTP-pyyntöjen lähettämiseen ja niihin saatujen vastausten lukemiseen voidaan käyttää [cURL](https://curl.haxx.se/)-sovellusta tai graafisella käyttöliittymällä varustettua [Postman](https://www.getpostman.com/apps)-ohjelmaa. Harjoituksessa käytetään Postman-sovellusta. Sen voi myös asentaa Chrome-laajennuksena.
 
