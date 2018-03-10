@@ -4,4 +4,4 @@
 
 :book: [Reference Manuals](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/References.md)
 
-:triangular_ruler: 
+:triangular_ruler: [Tutorials](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/VikiSnippets/Tutorials.md)
