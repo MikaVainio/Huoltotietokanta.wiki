@@ -260,3 +260,5 @@ function bodyMassIndex(weight, height) {
 // Funktion käyttäminen
 let bmi = bodyMassIndex(70, 1.7);
 ```
+
+> :bullb: Ohjelmointirakenteiden lukeminen helpottuu, kun käytetään sisennyksiä ja tarvittaessa tyhjiä rivejä koodilohkojen välissä. Atom-editorin käyttäjät voivat hyäyntää Atom Beautify -laajennusta. Se tekee koodista automaattisesti paremmin luettavaa. Myös Linter- ja hinter-laajennukset ohjaavat oikeaan kirjoitustapaan.
