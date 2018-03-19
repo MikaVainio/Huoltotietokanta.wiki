@@ -19,7 +19,7 @@ console.log('Takaisin js-objektiksi; id-ominaisuus on ' + asJsObject.id +
 # jQuery
 Javascript-kirjasto, jonka avulla voidaan nopeuttaa sovelluskehitystä. Kirjaston funktioilla voidaan muokata HTML-dokumenttien rakennetta ja sisältöä. Se sovelultuu myös CSS-määritysten muokkaamiseen, tietojen vaihtoon selaimen ja palvelimen välillä XML-muodossa (AJAX). [W3Schools:n jQuery](https://www.w3schools.com/jquery/default.asp)-sivuilla voi opiskella perusteet.
 # AJAX
-Asynchronous JavaScript And XML on mentelämä, jossa tiedonsiirto asiakkaan ja palvelimen välillä tapahtuu XML-muodossa. Se tarjoaa paremmat mahdollisuudet monimutkaisten tietorakenteiden määrittelemiseen ja tietotyyppien kuvaamiseen. AJAX-menetelmää voi opiskella [W3Schools:n AJAX-sivuilla](https://www.w3schools.com/js/js_ajax_intro.asp).
+Asynchronous JavaScript And XML on menetelmä, jossa tiedonsiirto asiakkaan ja palvelimen välillä tapahtuu XML-muodossa. Se tarjoaa paremmat mahdollisuudet monimutkaisten tietorakenteiden määrittelemiseen ja tietotyyppien kuvaamiseen. AJAX-menetelmää voi opiskella [W3Schools:n AJAX-sivuilla](https://www.w3schools.com/js/js_ajax_intro.asp).
 ## XML
 Extensible Markup Language on esitystapa, jonka avulla voidaan kuvata rakenteista tietoa. 
 ```xml
@@ -53,7 +53,7 @@ ECMAScript version 6 on European Computer Manufacturers Association -järjestön
 > ES6 on vuodelta 2015. Tämän jälkeen versionumeroina on ryhdytty käyttämään vuosilukuja. Viimeisin versio on ES2017.
 
 # Node
-Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työpöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitentin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
+Node.js on selaimen ulkopuolella toimiva javascript-tulkki. Sen avulla voi luoda javasciptiin, HTML-kieleen ja CSS-tyylitiedostoihin perustuvia työpöytäsovelluksia. Node.js:n pääasiallinen käyttötarkoitus on kuitenkin toimia palvelinohjelmistojen javascript-tulkkina. Siihen liittyy laaja ekosysteemi, joka tarjoaa erilaisia kirjastoja ja työkaluja web-teknologioihin perustuvien palveluiden ohjelmointiin.
 
 # MVC framework
 Sovellusta luodaan kolmessa tasossa:
@@ -64,15 +64,15 @@ Sovellusta luodaan kolmessa tasossa:
 ![](https://github.com/MikaVainio/Huoltotietokanta/blob/master/Docs/ModelViewController.png)
 
 # Event loop
-Perinteiseen ohjelmointiin, esim. C-kieliin (C, C++ ja C#) tottuneelle Node.js-ohjelmointi tuntuu aluksi vieraalta. Ohjelmaa tehtäessä ei luoda varsinaista pääohjelmaa ja siihen liittyvää ikuista silmukkaa. Node.js on tapahtumapohjainen kieli. Siinä on ohjelmoijalle näkymätön silmukka Event loop, joka reagoi erialisiin tapahtumiin, kuten HTTP-protokollalla verkon kautta palvelimelle lähetettyihin latauspyyntöihin. Ohjelmoijan tehtävänä onkin vain luoda koodia, jossa kerrotaan, miten näihin tapahtumiin reagoidaan. 
+Perinteiseen ohjelmointiin, esim. C-kieliin (C, C++ ja C#) tottuneelle Node.js-ohjelmointi tuntuu aluksi vieraalta. Ohjelmaa tehtäessä ei luoda varsinaista pääohjelmaa ja siihen liittyvää ikuista silmukkaa. Node.js on tapahtumapohjainen kieli. Siinä on ohjelmoijalle näkymätön silmukka Event loop, joka reagoi erilaisiin tapahtumiin, kuten HTTP-protokollalla verkon kautta palvelimelle lähetettyihin latauspyyntöihin. Ohjelmoijan tehtävänä onkin vain luoda koodia, jossa kerrotaan, miten näihin tapahtumiin reagoidaan. 
 Sovelluskehittäjä voi halutessaan myös luoda itse omia tapahtumia. Helppoja harjoituksia löytyy [W3Schools-sivustosta](https://www.w3schools.com/nodejs/nodejs_events.asp)
 
 # HTTP protocol
-Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle eriliaisia pyyntöjä (request), joista tärkeimmät ovat:
+Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle erilaisia pyyntöjä (request), joista tärkeimmät ovat:
 * Get - sivun tai tietojen latauspyyntö asiakassovellukseen
 * Post - lomakkeen tai tietojen lähetyspyyntö palvelinsovellukselle
 * Put - tietojen päivityspyyntö palvelinsovellukselle
-* Delete - tietojen poistopyyntö palvelinesovellukselle
+* Delete - tietojen poistopyyntö palvelinsovellukselle
 
 Palvelin vastaa (response) pyyntöihin lähettämällä web-sivun tai tiedot asiakassovellukselle. Mikäli pyyntö on virheellinen, asiakassovellukselle lähetetään virheilmoitus (virhekoodi ja mahdollisesti sivu, jossa kerrotaan virhe käyttäjälle ymmärrettävässä muodossa.
 
@@ -112,11 +112,11 @@ server.post('/login', urlencodedParser, function (request, response) {
 ```
 
 # Nonblocking code
-Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos käyttäjiä on paljon, se saattaa johtaa palvelimen resurssien loppumiseen. Node.js käyttää yhtä säiettä. Ohelmoija joutuu huolehtimaan siitä, että  I/O-toiminnoissa käytetään sopivia rutiineja, jotka eivät jää odottamaan tehtävän valmistumista, vaan ohjelman suoritus jatkuu ohjelmakoodin seuraavasta vaiheesta. Node.js-sovelluksessa ohjelmoijan ei tarvitse huolehtia säikeistyksestä.
+Perinteiset web-palvelimet luovat säikeen (thread) jokaiselle pyynnölle. Jos käyttäjiä on paljon, se saattaa johtaa palvelimen resurssien loppumiseen. Node.js käyttää yhtä säiettä. Ohjelmoija joutuu huolehtimaan siitä, että  I/O-toiminnoissa käytetään sopivia rutiineja, jotka eivät jää odottamaan tehtävän valmistumista, vaan ohjelman suoritus jatkuu ohjelmakoodin seuraavasta vaiheesta. Node.js-sovelluksessa ohjelmoijan ei tarvitse huolehtia säikeistyksestä.
 
-Sovelluksehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. Tähän käytetään asynkronisia I/O-operaatioita, callback-funktioita tai promise-mekanismia.
+Sovelluksenkehittäjän on kuitenkin rakennettava sovellus siten, että I/O-operaatioiden valmistumista tai monimutkaiseten funktioiden suorituksen päättymistä ei tarvitse jäädä odottamaan, vaan koodin suoritus voi jatkua. Tähän käytetään asynkronisia I/O-operaatioita, callback-funktioita tai promise-mekanismia.
 ## Callback function
-Peustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Ne ovat funktioita, jotka voidaan antaa toisen funktion parametreiksi. Ne mahdollistava asynkronisen koodin suorittamisen. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
+Perustekniikkana pääsäikeen keskeytymättömän suorituksen varmistamiseen käytetään callback-funktioita. Ne ovat funktioita, jotka voidaan antaa toisen funktion parametreiksi. Ne mahdollistava asynkronisen koodin suorittamisen. Seuraavassa koodikatkelmassa on esimerkki callback-funktiosta:
 ```javascript
 // Otetaan tiedostojenkäsittelykirjasto käyttöön
 const fs = require('fs');
