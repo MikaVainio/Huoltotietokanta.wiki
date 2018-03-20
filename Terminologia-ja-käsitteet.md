@@ -205,7 +205,7 @@ else {
 });
 
 // Käytetään promise-objektia
-promise.then(result => console.log('Tulokseksi saatiin ${result}'));
+promise.then(result => console.log(`Tulokseksi saatiin ${result}`));
 
 ```
 
